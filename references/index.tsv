@@ -1,0 +1,786 @@
+節	條	標題	性價比	收益	口徑	錢	時間	毅力	證據	爭議	人群	文件
+1	1	Buckle up in both the front and back seats	极高	大	死亡率	0	少	否	A			book/01-Do-Not-Die-Early.md
+1	2	Wear a helmet and fasten the strap when riding a motorcycle or electric bicycle	高	大	死亡率	少	少	否	A			book/01-Do-Not-Die-Early.md
+1	3	Install smoke alarms; add a carbon monoxide alarm if burning coal or using gas indoors for winter heating	高	大	死亡率	少	少	否	B			book/01-Do-Not-Die-Early.md
+1	4	Replace gas hoses and stoves when expired, never modify pipes yourself, and decline doorstep sales pitches from the gas company	高	大	死亡率	少	少	否	C			book/01-Do-Not-Die-Early.md
+1	5	Never pick, buy, or eat wild mushrooms: no folk identification method works	高	大	死亡率	0	少	些	A			book/01-Do-Not-Die-Early.md
+1	6	Keep e-bikes out of hallways and elevators, and never charge them at home	高	大	死亡率	0	少	些	A			book/01-Do-Not-Die-Early.md
+1	7	Check blood pressure, and take medication to reach target if it is high	高	大	死亡率	少	少	些	A			book/01-Do-Not-Die-Early.md
+1	8	After age 35, get your fasting blood sugar checked if you are overweight, and repeat every three years even if normal	一般	中	死亡率	少	少	否	A		35岁	book/01-Do-Not-Die-Early.md
+1	9	Avoid speeding, drunk driving, and using your phone, and pull over to rest when drowsy	高	大	死亡率	0	少	些	B			book/01-Do-Not-Die-Early.md
+1	10	Use a car seat for children under 4 instead of holding them	高	大	死亡率	多	少	否	A		婴幼儿,孩子,怀孕	book/01-Do-Not-Die-Early.md
+1	11	Install window restrictors or guards if you have young children; screens do not count as protection	高	大	死亡率	少	少	否	B		婴幼儿,孩子	book/01-Do-Not-Die-Early.md
+1	12	Keep children in sight near water; wear a life jacket when boating or swimming outdoors	高	大	死亡率	少	中	否	A			book/01-Do-Not-Die-Early.md
+1	13	Train balance and leg strength and adapt home bathrooms and stairs after age 60	一般	大	死亡率	少	多	是	A		老人,60岁	book/01-Do-Not-Die-Early.md
+1	14	Test for hepatitis B markers and check vaccination records before getting booster shots	高	大	死亡率	少	少	否	A			book/01-Do-Not-Die-Early.md
+1	15	Treat nail punctures, splinters, or dirty wounds the same day, and ask if you need a tetanus shot	高	大	死亡率	少	少	否	B			book/01-Do-Not-Die-Early.md
+1	16	Vaccinate females against HPV, the earlier the better	高	大	死亡率	多	少	否	A		女性,孩子	book/01-Do-Not-Die-Early.md
+1	17	Screen for breast cancer starting at age 40: mammogram every two years	一般	中	死亡率	少	少	否	A		女性+35岁	book/01-Do-Not-Die-Early.md
+1	18	Screen for cervical cancer after age 30, prioritizing HPV testing	高	大	死亡率	少	少	否	A		女性	book/01-Do-Not-Die-Early.md
+1	19	Start colorectal cancer screening at age 45 to 50 with a stool blood test or colonoscopy	一般	中	死亡率	少	中	否	A		35岁	book/01-Do-Not-Die-Early.md
+1	20	Get an annual flu vaccine if you have heart disease or are an older adult	高	大	死亡率	少	少	否	A			book/01-Do-Not-Die-Early.md
+1	21	Get the shingles vaccine after age 50	一般	中	死亡率	多	少	否	A		老人,35岁	book/01-Do-Not-Die-Early.md
+1	22	Get the pneumococcal vaccine if you are 65 or older	一般	中	死亡率	少	少	否	A		老人,60岁	book/01-Do-Not-Die-Early.md
+1	23	Test for Helicobacter pylori and eradicate if positive	高	大	死亡率	少	少	些	A			book/01-Do-Not-Die-Early.md
+1	24	Screen heavy smokers annually with low-dose chest CT	高	大	死亡率	少	少	否	A		35岁	book/01-Do-Not-Die-Early.md
+1	25	Call or text 988 if feeling depressed or having suicidal thoughts, and do not hoard sleeping pills or pesticides at home	极高	大	死亡率	0	少	否	B			book/01-Do-Not-Die-Early.md
+1	26	Keep a fire extinguisher, fire blanket, escape smoke hoods, and a first aid kit at home, and inspect them once a year	一般	中	死亡率	少	少	否	B			book/01-Do-Not-Die-Early.md
+1	27	Get checked if you see blood in your urine, even if it does not hurt and clears up the next day	一般	小	死亡率	少	中	否	B			book/01-Do-Not-Die-Early.md
+1	28	If You Have Erectile Dysfunction, Check Your Heart First—Do Not Treat It as Just a Bedroom Issue	一般	中	死亡率	少	中	否	A			book/01-Do-Not-Die-Early.md
+1	29	Lose weight, quit smoking, and keep blood pressure and blood sugar under control: erectile function can improve too	一般	小	死亡率	0	多	是	A			book/01-Do-Not-Die-Early.md
+1	30	Use condoms for the entire duration of sex, and never share needles	高	大	死亡率	少	少	些	A			book/01-Do-Not-Die-Early.md
+1	31	Get tested for HIV after high-risk exposure; testing at the Chinese CDC is free and confidential	高	大	死亡率	0	少	些	A			book/01-Do-Not-Die-Early.md
+1	32	Tell someone nearby the moment a suicidal thought surfaces, and hand over those next few dozen minutes	高	大	死亡率	0	少	些	B			book/01-Do-Not-Die-Early.md
+1	33	Do not count on resuscitation as a safety net: after swallowing pesticides or inhaling gas, emergency care might save your life, but not your lungs or brain	极高	大	死亡率	0	少	否	B			book/01-Do-Not-Die-Early.md
+1	34	Do not gamble on falling from heights thinking a few days in bed will fix it: most trauma ICU patients survive, but the cost is counted in years	极高	大	死亡率	0	少	否	B			book/01-Do-Not-Die-Early.md
+1	35	Do not trade "living with one kidney is fine" for cash: the remaining one works double duty, and 86% of kidney sellers report worse health	极高	大	死亡率	0	少	否	A			book/01-Do-Not-Die-Early.md
+1	36	Never pick up, dismantle, or scrap metal parts of unknown origin, and stay far away from the trefoil radiation symbol	极高	大	死亡率	0	少	否	A			book/01-Do-Not-Die-Early.md
+1	37	When gambling leads to borrowing to keep betting and persistent low mood, call or text 988 first, then hand bank cards and payment passwords to family	高	大	死亡率	0	少	些	B			book/01-Do-Not-Die-Early.md
+1	38	Ask about pre-exposure prophylaxis at a designated HIV clinic if you are an MSM engaging in high-risk sex: taking it consistently cuts infection risk by about 70%	一般	大	死亡率	多	中	些	A			book/01-Do-Not-Die-Early.md
+1	39	Get a dual-energy X-ray absorptiometry (DXA) bone density scan if you are a woman aged 65 or older, or earlier after menopause if you have risk factors	一般	中	死亡率	少	少	否	A		女性+35岁,老人	book/01-Do-Not-Die-Early.md
+1	40	Start and stick with prescribed osteoporosis medication if you have osteoporosis or a fragility fracture, and do not rely on calcium alone	高	大	死亡率	少	少	些	A		老人,35岁	book/01-Do-Not-Die-Early.md
+1	41	Measure ice thickness before stepping onto wild ice; stay off if it is under 15 cm, and avoid river ice and ice-fishing holes	一般	中	死亡率	少	少	否	C			book/01-Do-Not-Die-Early.md
+1	42	Install the wheel guard, wear safety goggles plus a face shield before using an angle grinder, hold it firmly with both hands, and never mount a wood-cutting saw blade	一般	中	死亡率	少	少	些	C			book/01-Do-Not-Die-Early.md
+1	43	Ask someone who seems down directly, "Have you thought about suicide?" — asking will not increase their risk	一般	小	死亡率	0	少	些	B			book/01-Do-Not-Die-Early.md
+1	44	Get an ECG if your heart races or beats irregularly; if atrial fibrillation is found, ask a doctor about anticoagulants to prevent stroke, and do not substitute aspirin	高	大	死亡率	少	少	些	A			book/01-Do-Not-Die-Early.md
+1	45	Screen adults once for hepatitis C antibodies, confirm with an RNA test if positive, and take 8 to 12 weeks of oral medication to cure the vast majority	高	大	死亡率	少	少	否	A			book/01-Do-Not-Die-Early.md
+1	46	Ventilate, test the air, wear protective gear, and post a watcher outside before entering confined spaces like septic tanks, manholes, or cellars—never jump in after someone who collapses, and call 911	一般	中	死亡率	多	中	些	C			book/01-Do-Not-Die-Early.md
+1	47	Screen with an endoscopy if you are 45 or older and at high risk for stomach or esophageal cancer (high-incidence area, family history, or positive H. pylori)	一般	中	死亡率	少	中	否	A		35岁	book/01-Do-Not-Die-Early.md
+1	48	Eat soaked wood ear and snow fungus right away without keeping them overnight, consume fresh rice noodles the day you buy them, and never ferment corn flour at home	高	大	死亡率	0	少	些	B			book/01-Do-Not-Die-Early.md
+1	49	If you cough or bring up phlegm for over two weeks or have blood in your sputum, get tested for tuberculosis at a designated hospital; if diagnosed, finish the entire medication course and do not stop just because you feel better	一般	大	死亡率	少	中	些	A			book/01-Do-Not-Die-Early.md
+1	50	At home, put cooked food in the fridge within two hours without waiting for it to cool, eat refrigerated leftovers within three to four days and heat them through before eating, and thaw frozen meat in the fridge or in the microwave	一般	小	死亡率	0	少	些	B			book/01-Do-Not-Die-Early.md
+2	1	Quit smoking as early as possible	高	大	死亡率	0	少	是	A			book/02-Do-Not-Die-Slowly.md
+2	2	Don't smoke at home or in the car, and don't let guests smoke indoors	高	大	死亡率	0	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	3	Don't Rely on Willpower Alone to Quit Smoking; Get Medication First: Varenicline Can More Than Double Your Success Rate	高	大	死亡率	少	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	4	Set a quit date, either stopping all at once or cutting down gradually to zero	一般	中	死亡率	0	少	是	A			book/02-Do-Not-Die-Slowly.md
+2	5	Visit a smoking cessation clinic, or call 12320 to check for local quit-smoking services	一般	大	死亡率	少	中	些	A			book/02-Do-Not-Die-Slowly.md
+2	6	Consider e-cigarettes only if you cannot quit otherwise; never touch them if you do not smoke	一般	中	死亡率	少	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	7	Cut out sugary drinks, and switching to sugar-free is not a fix	高	大	死亡率	0	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	8	Do not chew betel nut	高	大	死亡率	0	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	9	Switch your household salt to low-sodium salt (potassium-enriched salt)	一般	中	死亡率	少	少	否	A			book/02-Do-Not-Die-Slowly.md
+2	10	Brush thoroughly, clean between your teeth daily, and see a dentist if you lose teeth	一般	中	死亡率	少	少	些	B			book/02-Do-Not-Die-Slowly.md
+2	11	Walk 7,000–8,000 steps a day, or accumulate 150–300 minutes of brisk walking a week	一般	大	死亡率	0	多	些	A			book/02-Do-Not-Die-Slowly.md
+2	12	Check blood lipids regularly in adulthood (every 2 to 5 years before age 40, annually from age 40); take prescribed blood pressure and lipid-lowering medications regularly without stopping on your own	高	大	死亡率	少	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	13	Sleep around 7 hours a night on a consistent schedule	一般	中	死亡率	0	多	些	A			book/02-Do-Not-Die-Slowly.md
+2	14	Play racket sports regularly, like tennis, badminton, or table tennis	一般	大	死亡率	少	中	些	A			book/02-Do-Not-Die-Slowly.md
+2	15	Build up four to five minutes a day of short, vigorous bursts like climbing stairs or walking briskly	高	大	死亡率	0	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	16	Do 30–60 minutes of strength training per week	一般	中	死亡率	0	中	些	A			book/02-Do-Not-Die-Slowly.md
+2	17	Break up long stretches of sitting: get up and move around regularly	高	大	死亡率	0	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	18	Cut back on processed meat (ham, bacon, sausage, luncheon meat)	高	大	死亡率	0	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	19	Drink less or do not drink	高	大	死亡率	0	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	20	Do not quit cold turkey if you drink daily and get shaky or anxious when you stop	一般	大	死亡率	少	中	些	B			book/02-Do-Not-Die-Slowly.md
+2	21	If you want to cut back on alcohol, track your weekly drinks first and spend a few minutes talking with a doctor	一般	小	死亡率	0	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	22	Eat a small handful of nuts every day	高	大	死亡率	少	少	否	A			book/02-Do-Not-Die-Slowly.md
+2	23	Swap some red meat for fish and poultry	一般	小	死亡率	0	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	24	Replace some refined grains with whole grains	高	大	死亡率	少	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	25	Drink tea more than three times a week	一般	中	死亡率	少	少	否	A			book/02-Do-Not-Die-Slowly.md
+2	26	Drink three to four cups of coffee a day, keeping total caffeine under 400 mg, without sugar or sweet foam toppings; pregnant women, women at high risk of fractures, and people who get palpitations, anxiety, or insomnia from coffee are excluded	高	大	死亡率	少	少	否	A			book/02-Do-Not-Die-Slowly.md
+2	27	Eat 5 Servings (About 400 g) of Fruits and Vegetables Daily	一般	中	死亡率	少	中	些	A			book/02-Do-Not-Die-Slowly.md
+2	28	Cut back on ultra-processed foods (chips, instant noodles, pastries, ready meals)	一般	大	死亡率	0	多	是	A			book/02-Do-Not-Die-Slowly.md
+2	29	Switch from coal and firewood to electricity or gas for cooking and heating	高	大	死亡率	多	少	否	A			book/02-Do-Not-Die-Slowly.md
+2	30	Let hot drinks cool down before drinking; avoid scalding tea, soup, and coffee	高	大	死亡率	0	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	31	Step outside for some sun during the day—don't stay in the dark all day	高	中	死亡率	0	少	否	B			book/02-Do-Not-Die-Slowly.md
+2	32	Keep your BMI between 20 and 25, and lose weight if overweight	一般	大	死亡率	0	多	是	A			book/02-Do-Not-Die-Slowly.md
+2	33	Eat chili peppers four or more times a week	极高	大	死亡率	0	少	否	B			book/02-Do-Not-Die-Slowly.md
+2	34	Have one or two servings of milk or yogurt a day	高	大	死亡率	少	少	否	B			book/02-Do-Not-Die-Slowly.md
+2	35	No need to quit eggs: up to one a day is fine	一般	小	死亡率	0	少	否	B			book/02-Do-Not-Die-Slowly.md
+2	36	Take baths if you can, not just showers	高	大	死亡率	少	中	否	B			book/02-Do-Not-Die-Slowly.md
+2	37	Keep naps under half an hour and never over an hour; find the root cause if you cannot get through the day without a one- to two-hour nap	高	中	死亡率	0	少	否	B			book/02-Do-Not-Die-Slowly.md
+2	38	Catch up on lost sleep the very next night, not over the weekend	高	中	死亡率	0	少	否	B			book/02-Do-Not-Die-Slowly.md
+2	39	Switch away from night shifts as early as you can: cardiovascular risk climbs the longer you stay	一般	大	死亡率	多	中	是	A			book/02-Do-Not-Die-Slowly.md
+2	40	Buy prepackaged cooking oil with an SC license number instead of bulk workshop-pressed peanut oil	高	中	死亡率	0	少	否	B			book/02-Do-Not-Die-Slowly.md
+2	41	Cook with vegetable oil instead of lard and butter, don't rotate oils for health, and don't count on flaxseed oil for heart protection	一般	中	死亡率	0	少	些	A			book/02-Do-Not-Die-Slowly.md
+2	42	Turn on the range hood when stir-frying or deep-frying, from lighting the stove until cooking is done	高	大	死亡率	0	少	些	B			book/02-Do-Not-Die-Slowly.md
+2	43	If hot flashes and night sweats around menopause disrupt your life, get evaluated by a gynecologist for hormone therapy—do not just endure them or self-medicate, and never use hormones to prevent heart disease	高	大	死亡率	少	中	否	A		女性+35岁	book/02-Do-Not-Die-Slowly.md
+2	44	Count daily dog walks toward your step count if you already want a dog, but do not get one just for longevity	一般	大	死亡率	多	多	是	B			book/02-Do-Not-Die-Slowly.md
+2	45	If diagnosed with prediabetes (elevated blood sugar not yet reaching diabetes), rely on eating less, losing weight, and moving more to delay diabetes, and recheck blood sugar every six months	一般	大	死亡率	0	多	是	A			book/02-Do-Not-Die-Slowly.md
+2	46	Throw away the entire bag if peanuts, corn, nuts, rice, or flour get moldy instead of picking through them; spit out any bitter nut immediately	一般	中	死亡率	0	少	些	B			book/02-Do-Not-Die-Slowly.md
+2	47	Avoid raw freshwater fish and shrimp dishes, get screened for liver flukes if you have eaten them regularly, and take praziquantel as prescribed if infected	一般	中	死亡率	少	少	些	B			book/02-Do-Not-Die-Slowly.md
+3	1	Turn off non‑essential notifications and keep your phone out of sight while working	高	中	时间	0	少	否	B			book/03-Do-Not-Waste-Energy.md
+3	2	Keep a fixed wake-up time, even on weekends	一般	中	时间	0	少	些	B			book/03-Do-Not-Waste-Energy.md
+3	3	Get 7 to 8 hours of sleep each night; do not treat 6 hours as enough	一般	大	时间	0	多	些	A			book/03-Do-Not-Waste-Energy.md
+3	4	Do not touch caffeine after 2 p.m.	高	大	时间	0	少	些	A			book/03-Do-Not-Waste-Energy.md
+3	5	Batch-process emails and messages a few times per day	一般	中	时间	0	少	些	B			book/03-Do-Not-Waste-Energy.md
+3	6	When doing tasks that require continuous thinking, keep out even brief interruptions	极高	大	时间	0	少	否	B			book/03-Do-Not-Waste-Energy.md
+3	7	Do one thing at a time — don’t reply to messages while in a meeting	一般	中	时间	0	少	些	B			book/03-Do-Not-Waste-Energy.md
+3	8	Put away glowing screens an hour before bed; if you read, choose paper books or an E-ink screen with the front light off	一般	中	时间	0	少	是	B			book/03-Do-Not-Waste-Energy.md
+3	9	Go to sleep on schedule without staying up for games, short videos, or pornography	高	大	时间	0	少	是	B			book/03-Do-Not-Waste-Energy.md
+3	10	Don’t make major decisions or send important messages late at night	一般	小	时间	0	少	些	B			book/03-Do-Not-Waste-Energy.md
+3	11	Take a 10‑minute nap in the afternoon — don’t sleep half an hour	高	中	时间	0	少	否	B			book/03-Do-Not-Waste-Energy.md
+3	12	Using earplugs or finding a quiet room for memory-heavy tasks in open offices	一般	小	时间	少	少	否	B			book/03-Do-Not-Waste-Energy.md
+3	13	Don’t keep adding to your weekly hours: past about 49 hours, each extra hour yields less and less	高	大	时间	少	少	些	B			book/03-Do-Not-Waste-Energy.md
+3	14	When you notice yourself endlessly replaying a distressing memory, do something hands‑on instead	一般	中	时间	0	少	些	B			book/03-Do-Not-Waste-Energy.md
+3	15	Treat thoughts like "things will definitely get worse" as symptoms, not facts	一般	中	死亡率	0	少	些	B			book/03-Do-Not-Waste-Energy.md
+3	16	Cut back on draining relationships and learn to say no to unwanted requests	一般	中	时间	0	少	是	C			book/03-Do-Not-Waste-Energy.md
+3	17	Walk away when angry, and treat others like weather rather than enemies	一般	中	时间	0	少	些	B			book/03-Do-Not-Waste-Energy.md
+3	18	When mood is low, do the highest-value moves first: get moving, get more light, sleep on schedule, talk to someone, call or text 988	高	大	时间	0	中	些	A			book/03-Do-Not-Waste-Energy.md
+3	19	Treat police, doctors, and bank tellers as people who work by rules, not as roles: what moves a case is paperwork and deadlines, not emotion	一般	小	时间	0	少	些	C			book/03-Do-Not-Waste-Energy.md
+3	20	Don’t make “how others are doing” a daily habit: set limits on apps that show peers’ updates or turn them off	高	大	时间	0	少	是	A			book/03-Do-Not-Waste-Energy.md
+3	21	When you feel “everyone saw me make a fool of myself,” cut that estimate in half	一般	小	时间	0	少	些	B			book/03-Do-Not-Waste-Energy.md
+3	22	Treat “others expect me to be perfect” as a symptom, not as a fact	一般	小	死亡率	0	少	些	B			book/03-Do-Not-Waste-Energy.md
+3	23	When angry, don’t try to vent by smashing things, punching a bag, or going for a run — first calm your body down	一般	中	时间	0	少	些	A			book/03-Do-Not-Waste-Energy.md
+3	24	When something is weighing on you, you can write thoughts and feelings down for several days in a row, but do not expect it to cure disease	一般	小	时间	0	少	否	B			book/03-Do-Not-Waste-Energy.md
+3	25	Take painkillers like ibuprofen for menstrual cramps instead of toughing it out; see a gynecologist if pain disrupts work or school or persists after three months of medication	一般	中	时间	少	少	否	A		女性	book/03-Do-Not-Waste-Energy.md
+3	26	Try cognitive behavioral therapy first for chronic insomnia (more than three nights a week for three months or more) instead of starting right away on long-term sleeping pills	一般	中	时间	少	中	是	A			book/03-Do-Not-Waste-Energy.md
+3	27	If you snore loudly, gasp in your sleep, or feel drowsy while driving, get a sleep study for sleep apnea, and use a CPAP machine at night if it is moderate to severe	一般	中	时间	多	中	是	A			book/03-Do-Not-Waste-Energy.md
+4	1	Write “what to do” as “if… then…”	极高	大	时间	0	少	否	A			book/04-Do-Not-Waste-Time.md
+4	2	Write down exit criteria before starting	高	大	时间	0	少	些	B			book/04-Do-Not-Waste-Time.md
+4	3	When deciding whether to continue, only consider future investments and future returns — not what has already been invested	一般	中	时间	0	少	些	B			book/04-Do-Not-Waste-Time.md
+4	4	Estimate timelines based on actual time taken in past similar tasks, not on plans	极高	大	时间	0	少	否	B			book/04-Do-Not-Waste-Time.md
+4	5	Distribute an agenda beforehand; don’t hold meetings without one; stand if possible	高	中	时间	0	少	否	B			book/04-Do-Not-Waste-Time.md
+4	6	Cut down on meetings – use written asynchronous communication when possible	高	大	时间	0	少	些	B			book/04-Do-Not-Waste-Time.md
+4	7	Break large tasks into subtasks before estimating and starting work	高	中	时间	0	少	否	B			book/04-Do-Not-Waste-Time.md
+4	8	Set your own deadline for tasks without an external one	高	大	时间	0	少	些	B			book/04-Do-Not-Waste-Time.md
+4	9	Treat procrastination as a way to avoid discomfort, not as a sign of laziness or lack of effort	一般	中	时间	0	少	些	A			book/04-Do-Not-Waste-Time.md
+4	10	Keep desired items within reach and unwanted ones out of sight — no need to resist temptation on the spot	高	中	时间	0	少	否	B			book/04-Do-Not-Waste-Time.md
+4	11	Tie your money to your commitment — but first ask if you are willing to pay	一般	中	时间	少	少	些	A			book/04-Do-Not-Waste-Time.md
+4	12	New habits are measured in months, not “21 days”	一般	中	时间	0	少	是	B			book/04-Do-Not-Waste-Time.md
+4	13	For those whose procrastination is affecting daily life, self-help materials backed by randomized trials can be effective — no therapist required	一般	中	时间	0	中	些	A			book/04-Do-Not-Waste-Time.md
+4	14	Use your own hourly wage to decide which chores to outsource	高	大	时间	多	少	否	B			book/04-Do-Not-Waste-Time.md
+4	15	Set strict daily limits on short‑video and aimless scrolling	高	大	时间	0	少	是	C			book/04-Do-Not-Waste-Time.md
+4	16	Avoiding TV and scrolling news: view information at set times instead	高	大	时间	0	少	些	C			book/04-Do-Not-Waste-Time.md
+4	17	Spend some time learning keyboard shortcuts and automation for common software	一般	中	时间	0	中	些	B			book/04-Do-Not-Waste-Time.md
+4	18	Prioritize commute time when choosing housing to shorten your one-way trip	一般	大	时间	多	中	否	B			book/04-Do-Not-Waste-Time.md
+5	1	Turn off unused auto-renewals and renew manually when needed	高	中	金钱	0	少	否	C			book/05-Do-Not-Waste-Money.md
+5	2	File your annual individual income tax reconciliation between March and June, and claim all eligible special additional deductions	高	中	金钱	0	少	否	A			book/05-Do-Not-Waste-Money.md
+5	3	Use your housing provident fund beyond buying a home: rent, renovations, and property fees qualify starting September 20, 2026	高	中	金钱	0	少	否	A			book/05-Do-Not-Waste-Money.md
+5	4	Recalculate your mobile and broadband plans once a year, downgrade unused services, and file a complaint if your carrier blocks number porting	一般	中	金钱	0	少	些	A			book/05-Do-Not-Waste-Money.md
+5	5	Skip the lottery	高	中	金钱	0	少	否	A			book/05-Do-Not-Waste-Money.md
+5	6	Walk away whenever you hear "high return," "guaranteed principal," or "sure profit"	极高	大	金钱	0	少	否	A			book/05-Do-Not-Waste-Money.md
+5	7	Avoid minimum credit card payments and consumer installments; if	一般	中	金钱	0	少	些	C			book/05-Do-Not-Waste-Money.md
+5	8	Don't tip streamers, don't buy in-game items, and don't impulse-shop	一般	中	金钱	0	少	些	B			book/05-Do-Not-Waste-Money.md
+5	9	Refunds for large in-app purchases by children	一般	中	金钱	0	中	些	A		孩子	book/05-Do-Not-Waste-Money.md
+5	10	Teach children one rule: anyone online who asks you to touch your parents' phone or read out a verification code is a scammer	高	大	金钱	0	少	些	B		孩子	book/05-Do-Not-Waste-Money.md
+5	11	Decline extended warranties on electronics	高	中	金钱	0	少	否	B			book/05-Do-Not-Waste-Money.md
+5	12	Prioritize consistency-evaluated generics and centralized procurement drugs	极高	大	金钱	0	少	否	A			book/05-Do-Not-Waste-Money.md
+5	13	Link family members in your yibao (basic medical insurance) app so your personal account funds can cover care and medicine for your spouse, parents, and children	高	中	金钱	0	少	否	A			book/05-Do-Not-Waste-Money.md
+5	14	Drink boiled tap water instead of year-round water dispenser jugs or bottled water	高	中	金钱	0	少	否	C			book/05-Do-Not-Waste-Money.md
+5	15	Trade stocks infrequently, and stay especially still during wild market swings	高	大	金钱	0	少	些	A			book/05-Do-Not-Waste-Money.md
+5	16	Do not borrow to invest, use leverage, or buy what you do not understand	高	大	金钱	0	少	些	B			book/05-Do-Not-Waste-Money.md
+5	17	Use broad-market index funds instead of active funds for your long-term core holdings (money left untouched)	高	大	金钱	0	少	些	B			book/05-Do-Not-Waste-Money.md
+5	18	Choose lower-fee funds within the same category	极高	大	金钱	0	少	否	C			book/05-Do-Not-Waste-Money.md
+5	19	Do not put all your money into a single stock, platform, or property	高	大	金钱	0	少	些	B			book/05-Do-Not-Waste-Money.md
+5	20	Calculate tax savings and check withdrawal rules before opening an individual pension account; do not contribute just for tax deductions if you pay no income tax or are in the 3% bracket	高	中	金钱	0	少	否	A			book/05-Do-Not-Waste-Money.md
+5	21	Pay for the gym per visit or on a short plan unless you have over a year of steady attendance	一般	中	金钱	少	少	否	B			book/05-Do-Not-Waste-Money.md
+5	22	Sign a written contract when paying upfront; businesses in trouble must stop collecting funds, and you have the right to your unspent balance before they vanish	一般	中	金钱	0	少	些	A			book/05-Do-Not-Waste-Money.md
+5	23	Set a 24-hour cooling-off period for large non-essential purchases and use 7-day unconditional returns for online shopping	一般	中	金钱	0	少	些	C			book/05-Do-Not-Waste-Money.md
+5	24	Do not stockpile for strikethrough prices and mega-sales	一般	中	金钱	0	少	些	C			book/05-Do-Not-Waste-Money.md
+5	25	Prioritize pure protection insurance and treat returns and dividends as non-guaranteed	高	大	金钱	0	少	些	C			book/05-Do-Not-Waste-Money.md
+5	26	Buy enough commercial third-party liability insurance: compulsory auto liability limits are nationwide and low, and anything above them comes out of your own pocket	高	大	金钱	多	少	否	A			book/05-Do-Not-Waste-Money.md
+5	27	Build an emergency fund of 3 to 6 months of living expenses, kept where you can withdraw it anytime	高	大	金钱	0	少	些	C			book/05-Do-Not-Waste-Money.md
+5	28	Compare the numbers before prepaying your mortgage instead of relying on gut feel	极高	大	金钱	0	少	否	C			book/05-Do-Not-Waste-Money.md
+5	29	Rely on platform rules and the law for online shopping, not on livestreamers and "good reviews"	一般	中	金钱	0	少	些	A			book/05-Do-Not-Waste-Money.md
+5	30	When a livestream purchase goes wrong, demand seller and host information from the platform first—it must provide them	高	中	金钱	0	少	否	A			book/05-Do-Not-Waste-Money.md
+5	31	Claim ten times the price or a 1,000 RMB minimum compensation when you buy unsafe food, on top of a refund	一般	中	金钱	0	少	些	A			book/05-Do-Not-Waste-Money.md
+5	32	Check national spot-check bulletins, 3C certification, and energy labels before buying major items	高	中	金钱	0	少	否	B			book/05-Do-Not-Waste-Money.md
+5	33	Treat beaded bracelets, jade, luxury watches, and designer toys as money spent, not money saved	一般	中	金钱	0	少	些	A			book/05-Do-Not-Waste-Money.md
+5	34	For jewelry and jade, trust only inspection reports with a CMA mark, and verify the testing lab on the regulator's official website	高	中	金钱	0	少	否	A			book/05-Do-Not-Waste-Money.md
+5	35	Treat blind boxes and gacha draws as money that is never coming back	一般	小	金钱	0	少	些	A			book/05-Do-Not-Waste-Money.md
+5	36	Care about ingredients? Buy prepackaged: bulk food is not legally required to list them	一般	小	金钱	少	少	否	A			book/05-Do-Not-Waste-Money.md
+5	37	Sell losing stocks by preset rules instead of averaging down to break even	一般	中	金钱	0	少	些	A			book/05-Do-Not-Waste-Money.md
+5	38	Buy overseas assets like US stocks through QDII funds or Stock Connect, not offshore brokers or your personal foreign-exchange quota	高	中	金钱	0	少	否	A			book/05-Do-Not-Waste-Money.md
+5	39	Buy insurance only for losses you cannot bear, and cover the rest with an emergency fund	高	中	金钱	0	少	否	C			book/05-Do-Not-Waste-Money.md
+5	40	If family members rely on your income to live, buy term life insurance for the breadwinner first, not for your child	高	大	金钱	多	少	否	C			book/05-Do-Not-Waste-Money.md
+5	41	Regret buying a multi-year life or health insurance policy? Cancel it during the cooling-off period for a near-full refund	高	中	金钱	0	少	否	A			book/05-Do-Not-Waste-Money.md
+5	42	Check Whether It Is a Deposit or Insurance Before Signing at the Bank Counter	高	中	金钱	0	少	否	B			book/05-Do-Not-Waste-Money.md
+5	43	Cancel insurance policies yourself rather than through third-party agents, and call 12378 if you were misled	高	中	金钱	0	少	否	B			book/05-Do-Not-Waste-Money.md
+5	44	Name specific beneficiaries on your insurance policies and claim payouts on time: within 5 years for life insurance and 2 years for other policies	极高	大	金钱	0	少	否	A			book/05-Do-Not-Waste-Money.md
+5	45	Do not use real money to buy cryptocurrencies like Bitcoin or Tether, and do not follow others into group investments: these transactions are not protected by law, and you cannot recover your losses in court	极高	大	金钱	0	少	否	A			book/05-Do-Not-Waste-Money.md
+5	46	If you are self-employed, paying the minimum pension tier and hitting the required minimum years is the most cost-effective approach; it is not an immediate profit, and it takes about 10 years of payments to break even	一般	大	金钱	多	少	是	A			book/05-Do-Not-Waste-Money.md
+5	47	Inspect a new car upon delivery, keep the invoice and warranty certificate; request an exchange or refund if major defects appear in the first 7 or 60 days	高	大	金钱	0	中	些	A			book/05-Do-Not-Waste-Money.md
+5	48	When buying a used car from a dealer, check insurance and repair records first, write "not an accident or flood-damaged vehicle" into the contract, and claim a refund plus triple damages if deceived	高	大	金钱	少	中	否	A			book/05-Do-Not-Waste-Money.md
+5	49	Refuse dealership "financial service fees" when buying a car, and arrange insurance, loans, and registration yourself	高	中	金钱	0	少	否	B			book/05-Do-Not-Waste-Money.md
+5	50	If a tour guide takes you to an uncontracted shop and you buy goods, demand the travel agency process the return and advance the refund within 30 days of returning	高	大	金钱	0	中	些	A			book/05-Do-Not-Waste-Money.md
+5	51	Look up any bank-recommended investment on the bank's official app or website before buying—if it is not listed, the employee may be selling an unauthorized rogue product	极高	大	金钱	0	少	否	B			book/05-Do-Not-Waste-Money.md
+6	1	Don't take multivitamins just to live longer or prevent cardiovascular disease	高	中	金钱	0	少	否	A			book/06-The-Anti-List.md
+6	2	Don’t take regular fish oil just to prevent heart disease	高	中	金钱	0	少	否	A			book/06-The-Anti-List.md
+6	3	Do not take vitamin D for longevity if you are not deficient	高	中	金钱	0	少	否	A			book/06-The-Anti-List.md
+6	4	Do not take antioxidant supplements (beta-carotene, vitamin E, vitamin A) to prevent cancer	高	中	死亡率	0	少	否	A			book/06-The-Anti-List.md
+6	5	Don’t expect glucosamine/chondroitin to treat knee osteoarthritis	高	中	金钱	0	少	否	A			book/06-The-Anti-List.md
+6	6	Do not rely on vitamin C to prevent colds	一般	小	金钱	0	少	否	A			book/06-The-Anti-List.md
+6	7	Don’t get a whole-body PET-CT or tumor marker panel just because you have no symptoms	高	中	死亡率	0	少	否	A			book/06-The-Anti-List.md
+6	8	Don’t expect fitness trackers to help you lose weight	高	中	金钱	0	少	否	B			book/06-The-Anti-List.md
+6	9	Don’t pay a premium for organic food just to be “healthier”	高	中	金钱	0	少	否	B			book/06-The-Anti-List.md
+6	10	Don’t spend a lot on health products, herbal pastes, or tonics to “tone the body”	极高	大	金钱	0	少	否	C			book/06-The-Anti-List.md
+6	11	Don’t take probiotics long-term if you have no gut problems	一般	小	金钱	0	少	否	B			book/06-The-Anti-List.md
+6	12	Don't force yourself into cold showers just to "boost immunity"	一般	小	金钱	0	少	否	B			book/06-The-Anti-List.md
+6	13	Don’t buy detox, colon-cleansing, enzyme, or alkaline water products	高	中	金钱	0	少	否	C			book/06-The-Anti-List.md
+6	14	Don’t force yourself to drink water just to hit “8 glasses a day”	一般	小	金钱	0	少	否	C			book/06-The-Anti-List.md
+6	15	Do not pay for fortune-telling, tarot, or horoscopes to make decisions	高	中	金钱	0	少	否	B			book/06-The-Anti-List.md
+6	16	Do not buy blue-light glasses to "protect eyesight" or believe screens cause permanent damage, but treat severe eye pain and redness as an emergency	高	中	金钱	0	少	否	A			book/06-The-Anti-List.md
+6	17	Do not treat blood donation as personal healthcare: claims of "detox, lowering blood lipids, and preventing heart attacks" lack support from randomized trials, while frequent donation genuinely causes iron deficiency	一般	小	死亡率	0	中	些	A			book/06-The-Anti-List.md
+6	18	Do not rely on generic health check packages to prevent disease; stick to the few evidence-based screenings matched to age and sex	高	中	金钱	0	少	否	A			book/06-The-Anti-List.md
+6	19	Do not start uric acid-lowering drugs just because a routine checkup shows high uric acid if you have never had gout pain	一般	小	死亡率	0	少	否	A			book/06-The-Anti-List.md
+6	20	Do not get a preventive gallbladder removal just because an ultrasound found stones that have never hurt	高	中	死亡率	0	少	否	A			book/06-The-Anti-List.md
+6	21	Do not cut out calcium to prevent kidney stones	极高	大	死亡率	0	少	否	A			book/06-The-Anti-List.md
+6	22	Do not buy crystals, bead bracelets, or pixiu charms to "change your luck," "attract wealth," or "nourish the body"	一般	中	金钱	0	少	些	B			book/06-The-Anti-List.md
+6	23	Don’t expect shopping to lift your mood or boost your sense of self-worth	一般	中	金钱	0	少	是	B			book/06-The-Anti-List.md
+6	24	Don’t spend extra to move up a tier among people around you — bigger home, car, or circle	一般	中	金钱	0	少	些	B			book/06-The-Anti-List.md
+6	25	Don’t believe “willpower is like a muscle; use it a while and it’s gone”	高	中	时间	0	少	否	A			book/06-The-Anti-List.md
+6	26	Do not expect eating breakfast or 16:8 fasting to control your weight; pick a meal schedule you can stick to long term	一般	小	死亡率	0	少	否	A			book/06-The-Anti-List.md
+6	27	Don’t believe “masturbation harms the body” or “abstinence makes you better”; what to watch is whether it costs sleep, work, or relationships	一般	小	死亡率	0	少	否	B			book/06-The-Anti-List.md
+6	28	Do not pay for "sexual orientation conversion" or "gay conversion therapy", and do not send family members to them	极高	大	死亡率	0	少	否	B			book/06-The-Anti-List.md
+6	29	Do not rely on "proper lifting posture" or manual handling training to prevent back pain—reduce lifted weight and frequency, and exercise regularly	一般	中	死亡率	0	中	些	A			book/06-The-Anti-List.md
+6	30	Don’t count on loading calcium or drinking bone broth after a fracture to make bone heal faster	高	中	金钱	0	少	否	B			book/06-The-Anti-List.md
+6	31	Do not rely on AI chatbots to self-diagnose illness or handle legal issues; verify claims against original sources before seeking treatment, suing, or spending serious money	一般	小	死亡率	0	少	些	A			book/06-The-Anti-List.md
+6	32	Don’t skip saving because “people can die any time, spending early is happier”; about nine in ten people aged 30 live to 60	一般	中	金钱	0	少	些	B			book/06-The-Anti-List.md
+6	33	Don’t have arthroscopic clean-out or meniscus trimming for slowly worsening middle-aged and older knee pain (osteoarthritis, degenerative meniscus tear); lose weight and train thigh muscle first	一般	中	金钱	0	中	是	A		35岁	book/06-The-Anti-List.md
+6	34	Don’t count on melatonin to cure long-term insomnia; on average it only helps people fall asleep about 7 minutes sooner — start with cognitive behavioural therapy for insomnia	一般	小	金钱	0	少	否	A			book/06-The-Anti-List.md
+6	35	Do not demand an IV drip for a common cold or routine fever, and skip seasonal drips to "flush blood vessels"	一般	小	死亡率	0	少	否	C			book/06-The-Anti-List.md
+6	36	Do not spend big money stockpiling doomsday gear against a major disaster (expensive flashlights, tactical backpacks, complete emergency kits, long-term reserve food); following the official list and preparing 3 days of water and food per person is enough	高	中	金钱	0	少	否	C			book/06-The-Anti-List.md
+6	37	When news of a nuclear accident arrives, do not rush to buy iodized salt or take iodine tablets on your own; the iodine in iodized salt is not enough to protect against radiation, and iodine tablets should be taken only when the government says so	一般	小	死亡率	0	少	否	C			book/06-The-Anti-List.md
+7	1	After losing a job, apply online for Employment Insurance (EI) regular benefits through Service Canada right away	极高	大	金钱	0	少	否	C			book/07-Living-With-No-Money.md
+7	2	When wages are owed, file a free employment standards claim with the Ontario Ministry of Labour	高	大	金钱	0	中	些	C			book/07-Living-With-No-Money.md
+7	3	Apply for Legal Aid Ontario and free community legal clinics if you cannot afford a lawyer	极高	大	金钱	0	少	否	C			book/07-Living-With-No-Money.md
+7	4	When you have nowhere to sleep in Toronto, call 311 or Central Intake for an emergency shelter bed	一般	中	金钱	0	少	些	C			book/07-Living-With-No-Money.md
+7	5	Use free Employment Ontario services and Job Bank instead of paid agencies	高	中	金钱	0	少	否	C			book/07-Living-With-No-Money.md
+7	6	In a sudden emergency with no money for basics, ask Ontario Works about emergency assistance	一般	中	金钱	0	中	否	C			book/07-Living-With-No-Money.md
+7	7	If income is very low, apply for Ontario Works; if disability prevents work, apply for ODSP; file taxes every year for federal credits	高	大	金钱	0	中	些	C			book/07-Living-With-No-Money.md
+7	8	With a disability that limits work, apply for ODSP income support and its drug coverage	高	中	金钱	0	少	否	C			book/07-Living-With-No-Money.md
+7	9	Keep your OHIP health card valid; OHIP has no premium, but prescription drugs need a separate plan	高	大	金钱	少	少	否	C			book/07-Living-With-No-Money.md
+7	10	For serious illness, use OHIP first, then drug programs and income supports — do not touch payday or high-interest loans	高	大	金钱	0	中	些	C			book/07-Living-With-No-Money.md
+7	11	Replace lost Ontario ID and health card promptly; keep a second piece of ID separate	一般	小	金钱	少	少	否	C			book/07-Living-With-No-Money.md
+7	12	If work is hard to find, register with Employment Ontario and ask about Ontario Works employment supports	高	大	金钱	0	中	些	C			book/07-Living-With-No-Money.md
+7	13	Claim funded training through Better Jobs Ontario instead of paying for courses out of pocket	一般	中	金钱	0	中	些	C			book/07-Living-With-No-Money.md
+7	14	Stop just sending out resumes—use a systematic approach: learn skills, set goals, and ask for help	一般	大	金钱	0	中	是	A			book/07-Living-With-No-Money.md
+7	15	Pay no deposit for a job, surrender no ID, and refuse training loans and pyramid schemes	高	大	金钱	0	少	些	C			book/07-Living-With-No-Money.md
+7	16	Apply for rent-geared-to-income and affordable housing early; expect a long wait in Toronto	高	大	金钱	0	中	否	C			book/07-Living-With-No-Money.md
+7	17	Cut housing and food costs first: share housing, cook at home, and use food banks without shame	高	大	金钱	0	中	些	C			book/07-Living-With-No-Money.md
+7	18	Do not panic over gaps in CPP/EI contributions; check your records and keep filing taxes	极高	大	金钱	0	少	否	C			book/07-Living-With-No-Money.md
+7	19	After prison, bankruptcy or a bad credit record, use the formal Canadian paths back	一般	中	金钱	0	中	是	C			book/07-Living-With-No-Money.md
+7	20	On top of OHIP, consider private coverage only for the gaps: drugs, dental, disability, critical illness	高	大	金钱	少	少	否	C			book/07-Living-With-No-Money.md
+7	21	When there is truly nowhere to sleep, call 311/Central Intake first; 24-hour venues are only a last resort	一般	小	金钱	少	少	些	C			book/07-Living-With-No-Money.md
+7	22	If wages are owed, first identify the real employer: employee, temp agency, subcontractor or private household	高	中	金钱	0	少	否	C			book/07-Living-With-No-Money.md
+7	23	If you cannot repay credit cards or loans, call the lender yourself and get free non-profit credit counselling; do not borrow to pay debt	一般	中	金钱	0	中	些	C			book/07-Living-With-No-Money.md
+8	1	In a traffic accident, stop, help the injured, and call 911 if anyone is hurt—do not flee	极高	大	自由	0	少	否	C			book/08-Do-Not-End-Up-Inside.md
+8	2	If you realize you've been scammed, call your bank immediately, then report to local police and the Canadian Anti-Fraud Centre (1-888-495-8501)	极高	大	金钱	0	少	否	C			book/08-Do-Not-End-Up-Inside.md
+8	3	Hard rules against fraud in Canada: unknown callers, no codes/SIN, no unverified links, verify before e-transferring	高	大	金钱	0	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	4	A familiar face/voice on video or phone is not verification: hang up and call back on a saved number before sending money	高	大	金钱	0	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	5	If accused or summoned, get a lawyer first: you have the right to silence and to counsel—never delete records	一般	大	自由	多	中	些	C			book/08-Do-Not-End-Up-Inside.md
+8	6	If you are in trouble with the law, talk to a lawyer about voluntary surrender—do not flee or wait out a limitation period	高	大	自由	0	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	7	Never drive after drinking or using cannabis—including 'just moving the car'—and never lend your car to someone impaired or unlicensed	高	大	自由	少	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	8	Never lend bank cards, SIM cards, or payment accounts to anyone: 'card running' / money-mule work is not a part-time job	极高	大	自由	0	少	否	C			book/08-Do-Not-End-Up-Inside.md
+8	9	Check your credit reports with Equifax Canada and TransUnion Canada regularly for unauthorized loans and cards	高	中	金钱	0	少	否	C			book/08-Do-Not-End-Up-Inside.md
+8	10	Call 911 instead of throwing punches in a conflict: striking first can make you the accused	高	大	自由	0	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	11	Use force only to defend yourself or others, proportionately, and stop when the threat stops	一般	大	自由	多	中	些	C			book/08-Do-Not-End-Up-Inside.md
+8	12	If you have a grievance—unpaid wages, dismissal, or being scammed—use Ontario/federal complaint routes, Small Claims Court, or a lawyer; do not settle scores yourself	一般	大	自由	0	中	是	C			book/08-Do-Not-End-Up-Inside.md
+8	13	Never take anger out on strangers: ramming crowds or public violence brings the most serious Criminal Code charges	高	大	自由	0	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	14	Treat urges like 'taking someone down with me' as an emergency: leave the scene, hand over keys/weapons, and call or text 988 (911 if imminent)	高	大	自由	0	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	15	Never dismiss threats like 'no one gets out alive' as venting: call 911 and let police/mental-health responders assess	一般	大	自由	少	中	些	C			book/08-Do-Not-End-Up-Inside.md
+8	16	Do not defame people or spread unverified claims online; preserve evidence before reporting cyberbullying or harassment	高	大	自由	0	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	17	Read papers before signing, never sign for others, and never sign blank paper	高	大	金钱	0	少	些	A			book/08-Do-Not-End-Up-Inside.md
+8	18	Put loans in writing and think twice before guaranteeing or co-signing someone else's debt	极高	大	金钱	0	少	否	C			book/08-Do-Not-End-Up-Inside.md
+8	19	Mind Ontario limitation periods: most civil claims must be started within 2 years of discovery	极高	大	金钱	0	少	否	C			book/08-Do-Not-End-Up-Inside.md
+8	20	If sued or facing enforcement, disclose assets honestly and pay what you can—do not transfer property to relatives to defeat creditors	高	大	自由	0	中	些	C			book/08-Do-Not-End-Up-Inside.md
+8	21	If a judgment or collection record is wrong, get the court/credit record and apply to correct or set it aside	一般	中	金钱	0	中	些	C			book/08-Do-Not-End-Up-Inside.md
+8	22	Handle online shopping and second-hand scams: complain on the platform, charge back through your bank/card, report fraud, then weigh Small Claims Court	一般	中	金钱	少	中	些	C			book/08-Do-Not-End-Up-Inside.md
+8	23	Think twice before large gifts while dating or married: gifts are generally irrevocable, but family-property rules differ in Ontario	高	大	金钱	0	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	24	Document large relationship payments by e-transfer/bank transfer with clear memos and save messages; money obtained by deception can be fraud	极高	大	金钱	0	少	否	C			book/08-Do-Not-End-Up-Inside.md
+8	25	Protect premarital assets in Ontario: title, contributions, and marriage/cohabitation contracts matter—get legal advice before adding a spouse to a deed	一般	大	金钱	少	中	些	C			book/08-Do-Not-End-Up-Inside.md
+8	26	Check marital status and identity before marriage; swindling money under the guise of marriage is fraud	极高	大	金钱	0	少	否	C			book/08-Do-Not-End-Up-Inside.md
+8	27	Ask the price before work starts and watch the whole time for home repairs, vehicle inspections, and renovations	一般	中	金钱	0	少	些	B			book/08-Do-Not-End-Up-Inside.md
+8	28	Refuse to be a figurehead director/owner, and never lend your ID to register a company	极高	大	自由	0	少	否	C			book/08-Do-Not-End-Up-Inside.md
+8	29	Never carry luggage for strangers across borders or accept packages of unknown origin	极高	大	自由	0	少	否	B			book/08-Do-Not-End-Up-Inside.md
+8	30	Leash and license your dog in Toronto, vaccinate against rabies, and know owners are liable for bites	一般	大	金钱	少	中	些	C			book/08-Do-Not-End-Up-Inside.md
+8	31	Do not have sex with someone incapacitated, asleep, or under the age of consent	高	大	自由	0	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	32	If someone extorts money after sex or nude chat by threatening exposure: do not pay, preserve records, and report to police	高	大	金钱	0	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	33	False reports and false accusations can be crimes in Canada—document and get legal advice	一般	中	自由	0	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	34	In Canada the Crown must prove guilt beyond a reasonable doubt; coerced statements can be excluded, and appeals exist	高	大	自由	0	中	些	C			book/08-Do-Not-End-Up-Inside.md
+8	35	Wrongful detention/conviction compensation in Canada is exceptional—get legal advice, do not expect a per-day state tariff	极高	大	金钱	0	少	否	C			book/08-Do-Not-End-Up-Inside.md
+8	36	Claim compensation as a victim through police, victim services, insurance, or court—never link 'pay me' to 'I won't expose you'	一般	大	自由	多	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	37	If you are cyberbullied or harassed online: preserve evidence, use platform tools, and involve police for threats or stalking	一般	中	自由	0	中	些	C			book/08-Do-Not-End-Up-Inside.md
+8	38	Insurance-motivated killing is murder and insurance fraud in Canada: no payout, life sentence exposure	极高	大	自由	0	少	否	C			book/08-Do-Not-End-Up-Inside.md
+8	39	If police decline to lay charges, ask for the occurrence/report number and reasons, and ask about victim services and private prosecution options	一般	中	自由	0	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	40	Never give money or gift cards to 'investigators' or officials who contact you—verify independently; bribery is a crime	极高	大	自由	0	少	否	C			book/08-Do-Not-End-Up-Inside.md
+8	41	Recording conversations in Canada: one-party consent generally applies if you are a participant—get advice before recording or publishing	高	中	金钱	0	少	否	C			book/08-Do-Not-End-Up-Inside.md
+8	42	After an incident, photograph the wide view first, then relative positions, and finally damage and injuries; do not delete original files	高	中	金钱	0	少	否	C			book/08-Do-Not-End-Up-Inside.md
+8	43	Domestic violence: call 911, get medical help, and ask about peace bonds, bail conditions, and family-court protection orders	一般	大	自由	0	中	是	C			book/08-Do-Not-End-Up-Inside.md
+8	44	If a family member runs up gambling debts, do not rush to pay: you are generally not liable for another adult's debts unless you co-signed	高	大	金钱	0	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	45	Never 'witness' a loan with your face/ID or read out an SMS code: you may be the actual borrower in an 'AB loan' style scam	高	大	金钱	0	少	些	C			book/08-Do-Not-End-Up-Inside.md
+8	46	Put good locks on doors and windows, add an outdoor sensor light, and actually lock up when leaving: real burglary prevention relies on these basics; a standalone alarm shows no benefit	一般	中	金钱	少	少	些	B			book/08-Do-Not-End-Up-Inside.md
+9	1	Do not spread unverified disaster/emergency claims or fake AI scene images; check official alerts first	高	大	自由	0	少	些	C			book/09-Legal-Red-Lines.md
+9	2	Canada protects free expression, but hate propaganda, threats, and defamation are limits—do not post hateful or threatening content	高	大	自由	0	少	些	C			book/09-Legal-Red-Lines.md
+9	3	Viewing foreign websites is generally lawful in Canada; the risks are malware, scams, and illegal content—never download or share child sexual abuse material	高	大	自由	0	少	些	C			book/09-Legal-Red-Lines.md
+9	4	Adult pornography involving consenting adults is generally legal in Canada; anything involving minors, non-consent, or distribution to minors is not	极高	大	自由	0	少	否	C			book/09-Legal-Red-Lines.md
+9	5	Never take side gigs that use your bank account to receive, withdraw, or transfer money (money-mule work)	极高	大	自由	0	少	否	C			book/09-Legal-Red-Lines.md
+9	6	Do not 'package' loan applicants or fabricate documents for commissions	极高	大	自由	0	少	否	C			book/09-Legal-Red-Lines.md
+9	7	Do not withdraw from a found bank card; for a found phone or wallet, contact the owner or hand it to police	极高	大	自由	0	少	否	C			book/09-Legal-Red-Lines.md
+9	8	Claim discounts under your own identity—do not mass-register fake accounts or exploit loopholes for repeat claims	高	大	自由	0	少	些	C			book/09-Legal-Red-Lines.md
+9	9	Never throw anything from balconies or windows in Toronto—cigarette butts, trash, and bottles can kill and bring charges	极高	大	自由	0	少	否	C			book/09-Legal-Red-Lines.md
+9	10	Replica, BB, and air guns in Canada: know firearm definitions, storage, and municipal rules before buying or carrying	极高	大	自由	0	少	否	C			book/09-Legal-Red-Lines.md
+9	11	Register and fly drones under Transport Canada rules; never fly near airports, emergency operations, or restricted airspace	高	中	自由	0	少	否	C			book/09-Legal-Red-Lines.md
+9	12	Do not secretly film people where they expect privacy, and never install cameras in rentals, hotels, or bathrooms	极高	大	自由	0	少	否	C			book/09-Legal-Red-Lines.md
+9	13	Casual social gambling is different from running a gambling operation: do not take a cut, act as the house, or run online gambling without authorization	高	大	自由	0	少	些	C			book/09-Legal-Red-Lines.md
+9	14	Do not eat, buy, sell, or keep protected wildlife or plants; follow Ontario hunting/fishing and species-at-risk rules	极高	大	自由	0	少	否	C			book/09-Legal-Red-Lines.md
+9	15	Never detain, lock up, or corner a debtor to collect a debt in Canada	高	大	自由	0	少	些	C			book/09-Legal-Red-Lines.md
+9	16	Do not lend your ID or use someone else's ID, SIN, or health card to register, open accounts, or buy tickets	极高	大	自由	0	少	否	C			book/09-Legal-Red-Lines.md
+9	17	When stopped or arrested by police in Canada, stay calm, do not resist, and exercise your right to counsel	高	大	自由	0	少	些	C			book/09-Legal-Red-Lines.md
+9	18	If the other person is under the age of consent, 'they agreed' is not a defence	极高	大	自由	0	少	否	C			book/09-Legal-Red-Lines.md
+9	19	Before you hit someone, count the Canadian ledger: assault charges, bail conditions, civil damages, and a criminal record	高	大	自由	0	少	些	C			book/09-Legal-Red-Lines.md
+9	20	If you cannot raise a child, use Ontario adoption/child-welfare routes—never sell, transfer for money, or abandon a baby	高	大	自由	0	中	否	C		婴幼儿,孩子,怀孕	book/09-Legal-Red-Lines.md
+9	21	Do not fabricate accidents or inflate losses: insurance fraud in Canada includes staged collisions and false claims	极高	大	自由	0	少	否	C			book/09-Legal-Red-Lines.md
+9	22	Do not sell organs or broker transplants: organ trade is illegal and dangerous in Canada	极高	大	自由	0	少	否	C			book/09-Legal-Red-Lines.md
+9	23	Buying sexual services is criminalized in Canada; do not solicit, and never involve minors or trafficked persons	一般	中	自由	0	少	些	C			book/09-Legal-Red-Lines.md
+9	24	Fan translations, reposting films/shows, pirated e-books, and cloud-link sharing can infringe Canadian copyright even if free	高	大	自由	0	少	些	C			book/09-Legal-Red-Lines.md
+9	25	Fanfiction and derivative works: permission, parody/satire fair dealing, and trademark risks—get advice before selling	高	大	金钱	0	少	些	C			book/09-Legal-Red-Lines.md
+9	26	Do not carry weapons for self-defence in Canada: pepper spray, stun guns, batons, and concealed knives can be prohibited/restricted	极高	大	自由	0	少	否	C			book/09-Legal-Red-Lines.md
+9	27	Fishing in Ontario requires a licence and seasons/limits; never electrofish, poison, blast, or use banned gear	高	大	自由	0	少	些	C			book/09-Legal-Red-Lines.md
+9	28	Outdoor fires in Ontario: check burn bans and permits; if you see a wildfire call 911	高	大	自由	0	少	些	C			book/09-Legal-Red-Lines.md
+9	29	Do not cheat on exams, hire proxies, or buy answers—for school, licensing, driving, or professional qualifications	高	大	自由	0	少	些	C			book/09-Legal-Red-Lines.md
+10	1	Meet more people instead of fixating on just one: whether two people click cannot be predicted beforehand	一般	中	时间	0	中	些	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	2	Stop after a clear refusal — continued pursuit is a public-order offence, not “sincerity”	一般	中	自由	0	少	是	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	3	Gauge someone's interest by their actions, not just their "signals": who initiates, who plans, who follows up	一般	中	时间	0	少	些	B			book/10-Is-Love-And-Marriage-Worth-It.md
+10	4	Whether a relationship is good depends mainly on how you feel in it, not on the other person’s attributes	一般	中	时间	0	少	些	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	5	Take turns answering questions that get gradually deeper to build closeness—skip conversation scripts	一般	小	时间	0	少	否	B			book/10-Is-Love-And-Marriage-Worth-It.md
+10	6	Long-distance relationships are not worse than same-city ones; the real hurdle is the first three months after moving in together	一般	中	时间	多	多	是	B			book/10-Is-Love-And-Marriage-Worth-It.md
+10	7	Look at the registration figures before listening to elders: what the marriage rate and divorce rate each mean	一般	小	时间	0	少	否	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	8	Factor in the health benefits of marriage, but discount them as observational data	一般	小	死亡率	0	少	否	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	9	Discussing labor division before marriage helps clarify unpaid work responsibilities	高	大	时间	0	中	些	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	10	For marriage’s money account, look first at the law’s default rules, then decide whether to make a written agreement	高	大	金钱	0	中	些	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	11	When parents help buy a home, state clearly on the transfer whether it is a gift or a loan	极高	大	金钱	0	少	否	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	12	A large sum one spouse borrows is not automatically your debt if you did not sign and did not later acknowledge it	高	大	金钱	0	少	些	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	13	Registering needs only an identity card plus a signed statement — no household register, no fee, certificate issued on the spot	一般	小	金钱	0	少	否	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	14	Get a premarital checkup and disclose any major illness before marriage registration	一般	中	死亡率	少	少	否	B			book/10-Is-Love-And-Marriage-Worth-It.md
+10	15	Calculate your exit costs: Uncontested divorce has a 30-day cooling-off period, while contested divorce requires statutory grounds	高	大	金钱	0	中	些	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	16	Keep a separate ledger for "marrying for your elders"—do not mix it with your own	一般	中	时间	0	少	些	C			book/10-Is-Love-And-Marriage-Worth-It.md
+10	17	Treat relationship quality as a health account: argue about the matter not the person — no name-calling, no sarcasm	一般	小	死亡率	0	少	些	B			book/10-Is-Love-And-Marriage-Worth-It.md
+10	18	Set up a power of attorney, voluntary guardianship, and a will while both of you are clearheaded: by law you are not close relatives, and without them you have no signing rights or inheritance rights	一般	大	自由	少	中	些	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	19	Do not marry by hiding sexual orientation, and do not treat a marriage of convenience as an easy fix: in law it is a real marriage, and the only exit is divorce	一般	中	金钱	0	少	是	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	20	Go to couples therapy together when stuck in recurring fights and silent treatment (except in domestic violence): waiting it out rarely fixes things on its own	一般	中	时间	多	中	是	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	21	Register your marriage officially even after holding a wedding ceremony: without registration you are not legal spouses, and if your partner dies you have no spousal inheritance rights	极高	大	金钱	0	少	否	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	22	When a spouse secretly tips livestreamers heavily or transfers joint money to an affair partner: petition to divide marital property without divorcing, and sue to recover third-party transfers	一般	大	金钱	多	中	些	A			book/10-Is-Love-And-Marriage-Worth-It.md
+10	23	Put custody, child support, and visitation schedules in writing when divorcing with minor children: the more specific the agreement, the fewer lawsuits later	一般	中	金钱	0	中	些	A		婴幼儿,孩子	book/10-Is-Love-And-Marriage-Worth-It.md
+11	1	Ask before acting: could the vendor/platform report it? If investigated, hire a criminal/regulatory lawyer immediately	高	大	自由	0	少	些	C			book/11-Red-Lines-For-Techies.md
+11	2	Do not make or sell game cheats or modified apps (including WeChat mods): copyright, contract, and computer-misuse risk in Canada	高	大	自由	0	少	些	C			book/11-Red-Lines-For-Techies.md
+11	3	Do not write or sell ticket-snatching, flash-sale, fake-order, or coupon-farming bots	极高	大	自由	0	少	否	C			book/11-Red-Lines-For-Techies.md
+11	4	Scrape only lawfully: respect terms, access controls, copyright, and PIPEDA—do not collect or sell personal information	高	大	自由	0	少	些	C			book/11-Red-Lines-For-Techies.md
+11	5	Refuse development orders for gambling, fraud, or exploitative adult-content apps; do not set up payment gateways to evade controls	高	大	自由	0	少	些	C			book/11-Red-Lines-For-Techies.md
+11	6	When you leave a job, hand over access; do not delete databases, leave backdoors, or lock systems—even if owed money	高	大	自由	0	少	些	C			book/11-Red-Lines-For-Techies.md
+11	7	When you leave, do not take source code, client lists, or technical documents, or reuse them at the next employer	高	大	自由	0	少	些	C			book/11-Red-Lines-For-Techies.md
+11	8	Do not run your programs on others' computers/servers/cameras or mine crypto on company machines	极高	大	自由	0	少	否	C			book/11-Red-Lines-For-Techies.md
+11	9	Do not penetration-test others' systems without written authorization; 'good intentions' are not a defence	高	大	自由	0	少	些	C			book/11-Red-Lines-For-Techies.md
+11	10	Disclose vulnerabilities responsibly: notify the vendor, allow patch time, and do not publish exploit details prematurely	高	中	自由	0	少	否	C			book/11-Red-Lines-For-Techies.md
+11	11	VPNs are generally lawful in Canada; do not sell tools/accounts to commit fraud, evade court orders, or access illegal content	极高	大	自由	0	少	否	C			book/11-Red-Lines-For-Techies.md
+11	12	Ontario non-competes are generally prohibited for employees—check the date, executive/sale-of-business exceptions, and non-solicit/NDA limits	高	中	金钱	0	少	否	C			book/11-Red-Lines-For-Techies.md
+11	13	Employee IP in Canada depends on contract and duties: check invention-assignment clauses; do personal projects on your own time/equipment without company code	一般	中	金钱	0	少	些	C			book/11-Red-Lines-For-Techies.md
+11	14	Using open-source code such as GPL in products: Open-source it per the license or switch licenses — don’t treat this as “no one cares”	一般	中	金钱	0	少	些	B			book/11-Red-Lines-For-Techies.md
+11	15	Collect only necessary personal information, get meaningful consent, and maintain a clear privacy policy (PIPEDA)	一般	中	自由	0	少	些	C			book/11-Red-Lines-For-Techies.md
+11	16	Launching a website/app in Canada needs no ICP filing—instead handle business registration, HST, CASL, PIPEDA, and consumer law	一般	中	自由	少	中	否	C			book/11-Red-Lines-For-Techies.md
+11	17	Generative AI services in Canada: no general algorithm filing, but privacy, copyright, consumer, and sector rules apply	一般	中	自由	0	中	否	C			book/11-Red-Lines-For-Techies.md
+11	18	Ad-blocking tools in Canada: copyright/TPM, contract, and competition issues—do not strip ads by circumventing protections or deceiving users	高	大	金钱	0	少	些	C			book/11-Red-Lines-For-Techies.md
+11	19	Do not resell foreign AI APIs in breach of terms, export controls, privacy law, or sanctions	高	大	自由	0	少	些	C			book/11-Red-Lines-For-Techies.md
+11	20	Stop writing, selling, or sharing cracks, keygens, and pirated software: Canadian copyright law provides civil and, at commercial scale, criminal remedies	高	大	自由	0	少	些	C			book/11-Red-Lines-For-Techies.md
+11	21	Do not launch or sell DDoS/'stress-test' attacks; test only systems you own or are authorized in writing to test	高	大	自由	0	少	些	C			book/11-Red-Lines-For-Techies.md
+12	1	Only put in money you can afford to lose; don't touch family savings or borrow to open	高	大	金钱	0	少	些	B			book/12-Starting-Your-Own-Business.md
+12	2	Don't sign personal guarantees on company loans; spouses should stay off the signature line	高	大	金钱	0	少	些	A			book/12-Starting-Your-Own-Business.md
+12	3	Pick the right entity before opening: sole props and general partners pay to the end; only LLCs are «limited»	高	大	金钱	少	中	否	A			book/12-Starting-Your-Own-Business.md
+12	4	Don't be a nominal shareholder or hold shares for someone else	极高	大	金钱	0	少	否	A			book/12-Starting-Your-Own-Business.md
+12	5	Before franchising, check MOFCOM filing, get written disclosure, and put a cooling-off period in the contract	高	大	金钱	0	中	否	A			book/12-Starting-Your-Own-Business.md
+12	6	Before registration, fix name, premises, scope, and registered capital; with complete papers you can get the license on the spot	一般	中	金钱	0	中	否	A			book/12-Starting-Your-Own-Business.md
+12	7	Licensed trades: don't open until the license is issued	高	大	自由	0	中	否	A			book/12-Starting-Your-Own-Business.md
+12	8	Categorize your food business before starting: production and catering require a permit, prepackaged food needs filing, and fresh produce needs no permit	一般	中	自由	少	中	否	A			book/12-Starting-Your-Own-Business.md
+12	9	Check labels before selling prepackaged food: list the production date, shelf life, and ingredients as required	一般	中	自由	少	中	否	A			book/12-Starting-Your-Own-Business.md
+12	10	Ordinary food must not claim to treat disease—labels, instructions, ads, and live-stream scripts count	一般	中	自由	0	少	些	A			book/12-Starting-Your-Own-Business.md
+12	11	Know the criminal lines in the food trade: selling diseased meat or substandard stock is a crime; adulterating with toxic substances starts at up to five years in prison regardless of sales revenue	极高	大	自由	0	少	否	A			book/12-Starting-Your-Own-Business.md
+12	12	File tax returns on schedule once licensed: report even with zero income, and file zero returns only when eligible	一般	中	金钱	0	中	些	A			book/12-Starting-Your-Own-Business.md
+12	13	Only issue invoices for real transactions, and let small-scale taxpayers make full use of tax exemptions	极高	大	自由	0	少	否	A			book/12-Starting-Your-Own-Business.md
+12	14	Anyone claiming to be the tax bureau and pressing you by phone or message to pay into a designated account is a scam; handle tax only through e-Tax and 12366	高	中	金钱	0	少	否	A			book/12-Starting-Your-Own-Business.md
+12	15	When you take money, write "earnest deposit", not "booking payment". Write the penalty as a number, and review a payment term as if you were lending	极高	大	金钱	0	少	否	A			book/12-Starting-Your-Own-Business.md
+12	16	Sign a written labor contract within the first month; register for social insurance within 30 days	高	大	金钱	多	少	否	A			book/12-Starting-Your-Own-Business.md
+12	17	Pay wages per contract and law; put raises, loans, and bonuses in writing	一般	中	金钱	0	少	些	C			book/12-Starting-Your-Own-Business.md
+12	18	Sell before building: validate buyer interest with pre-orders and small batches before funding production	一般	大	金钱	少	中	些	B			book/12-Starting-Your-Own-Business.md
+12	19	Run the sample through a mass-production checklist before you commit to a production run	一般	大	金钱	少	中	些	C			book/12-Starting-Your-Own-Business.md
+12	20	Keep invoices and supplier records for every purchase batch; skip goods priced far below market—if staff buy counterfeits for the company, the owner can still be the one convicted	高	大	自由	0	少	些	A			book/12-Starting-Your-Own-Business.md
+12	21	Art on products, packaging, tags, and ads must be yours or licensed—recoloring or adding icons is not «changed enough»	高	大	自由	少	少	些	A			book/12-Starting-Your-Own-Business.md
+12	22	Work within posted procedures; before off-book favors, decide who bears liability	一般	中	自由	0	少	些	B			book/12-Starting-Your-Own-Business.md
+12	23	Close down properly if you lose money: use simplified deregistration if eligible, file for bankruptcy if insolvent, and never just abandon the business	高	大	金钱	0	中	些	A			book/12-Starting-Your-Own-Business.md
+12	24	Before paying for e-commerce store management, training courses, or "no-inventory" setups, ask whether extra fees will follow and where sales actually come from	高	大	金钱	0	少	些	B			book/12-Starting-Your-Own-Business.md
+12	25	File your annual report online every year between January 1 and June 30 if you run a company or are self-employed, even with zero business—filing is free	一般	中	自由	0	少	些	A			book/12-Starting-Your-Own-Business.md
+12	26	Raise business funds only face-to-face with family, friends, and staff; never solicit money on social media or let them recruit outsiders for you	高	大	自由	0	少	些	A			book/12-Starting-Your-Own-Business.md
+12	27	Check whether a space allows your business before signing a lease: converting a home into a shop requires unanimous consent from the entire building, and restaurants producing cooking fumes cannot open in residential buildings	高	大	金钱	0	中	否	A			book/12-Starting-Your-Own-Business.md
+12	28	When several people open a shop together, put capital, profit splits, who decides, who draws wages, and how to exit into a written agreement before opening	一般	中	金钱	0	中	些	C			book/12-Starting-Your-Own-Business.md
+13	1	If someone collapses, is unresponsive, and is not breathing normally, push hard on the chest immediately, and have a bystander call 911 and find an AED	高	大	死亡率	0	中	否	A			book/13-Emergencies.md
+13	2	When an older person falls or someone collapses, squat down, check responsiveness and breathing, and call 911 before rushing to pull them up	高	大	死亡率	0	少	些	C			book/13-Emergencies.md
+13	3	Call emergency services immediately if a face droops, an arm goes weak, or speech slurs—do not wait or drive yourself	极高	大	死亡率	0	少	否	A			book/13-Emergencies.md
+13	4	Call emergency services for a stroke if the room suddenly spins, you see double, lose vision in one eye, or cannot touch your nose	极高	大	死亡率	0	少	否	B			book/13-Emergencies.md
+13	5	Treat sudden curtain-like vision loss in one eye as a stroke emergency, even if it clears up in minutes	高	大	死亡率	0	中	否	B			book/13-Emergencies.md
+13	6	Go to an eye emergency room that day if one eye is painful, red, and swollen, lights have rainbow halos, and you have a headache with nausea	高	大	死亡率	0	中	否	B			book/13-Emergencies.md
+13	7	If crushing chest pain, heaviness, or tightness lasts over 15 minutes without relief, or comes with cold sweats, nausea, or shortness of breath, call emergency services—do not tough it out or drive yourself	极高	大	死亡率	0	少	否	B			book/13-Emergencies.md
+13	8	Sudden tearing pain moving from the chest to the back and lower back: call an ambulance and clearly state it feels "like tearing"	极高	大	死亡率	0	少	否	B			book/13-Emergencies.md
+13	9	Go to the emergency room immediately for a head CT if you get a sudden "worst headache of your life" that peaks within an hour	高	大	死亡率	少	中	否	A			book/13-Emergencies.md
+13	10	If an older adult develops an unsteady gait, sluggishness, drowsiness, or one-sided weakness weeks to months after a head bump, get a head CT scan	高	大	死亡率	少	中	否	B		老人,60岁	book/13-Emergencies.md
+13	11	Seek medical care promptly if one leg suddenly swells, feels tight, and hurts to the touch; call 911 immediately if sudden shortness of breath or chest pain develops	高	大	死亡率	少	中	否	B			book/13-Emergencies.md
+13	12	Press hard on massive bleeding right away, use a tourniquet on limbs if pressing fails, and call emergency services immediately	高	大	死亡率	少	中	否	A			book/13-Emergencies.md
+13	13	Wash cat or dog bites and scratches alternately with soapy water and running water for 15 minutes, and get vaccinated the same day	高	大	死亡率	少	少	否	A			book/13-Emergencies.md
+13	14	Cool burns immediately under cool running water for 20 minutes; do not apply toothpaste or soy sauce	极高	大	死亡率	0	少	否	A			book/13-Emergencies.md
+13	15	Treat a sudden full-body rash with trouble breathing or dizziness as anaphylactic shock: call emergency services immediately and state it clearly	极高	大	死亡率	0	少	否	B			book/13-Emergencies.md
+13	16	If someone has a seizure and collapses, clear the area, turn them on their side, time it, and put nothing in their mouth; do the same for a child having a febrile seizure	高	中	死亡率	0	少	否	B			book/13-Emergencies.md
+13	17	If a person with diabetes suddenly shakes, breaks into a cold sweat, or slurs speech while still conscious and able to swallow, give 15 g of sugar first and recheck in 15 minutes	极高	大	死亡率	0	少	否	A			book/13-Emergencies.md
+13	18	If someone is being electrocuted, cut the power first or push the source away with a dry wooden stick—never grab them with bare hands	极高	大	死亡率	0	少	否	B			book/13-Emergencies.md
+13	19	If a carbon monoxide alarm goes off, or everyone in the room has a headache and nausea, get outside before calling for help	极高	大	死亡率	0	少	否	B			book/13-Emergencies.md
+13	20	Do not induce vomiting after swallowing cleaners, pesticides, or medications; bring the container to the hospital right away; flush splashes to the eyes or skin with plenty of water for at least 15 minutes	极高	大	死亡率	0	少	否	B			book/13-Emergencies.md
+13	21	If splashed with chemicals like acids or alkalis, immediately strip contaminated clothes, flush with plenty of running water, hold eyelids open for eye flushes, and flush long enough before leaving	极高	大	死亡率	0	少	否	B			book/13-Emergencies.md
+13	22	For dizziness, nausea, lack of sweat, or confusion in severe heat, move to shade immediately, strip clothes, pour water to cool down, do not give water if unconscious, and call emergency services	极高	大	死亡率	0	少	否	B			book/13-Emergencies.md
+13	23	Give conscious heat victims cool light salt water or sports drinks in small, frequent sips; do not chug, and avoid alcohol and high-sugar drinks	高	中	死亡率	0	少	否	B			book/13-Emergencies.md
+13	24	Crawl low in a fire, feel doors before opening, take the stairs, and never turn back once outside	高	大	死亡率	少	少	否	B			book/13-Emergencies.md
+13	25	If you see someone drowning, shout for help and call 911 first, extend a pole or throw a float, and do not enter the water yourself	高	大	死亡率	0	少	些	C			book/13-Emergencies.md
+13	26	If someone is choking and cannot speak, stand behind anyone over age 1 to give 5 back blows and 5 abdominal thrusts; start CPR if they collapse	极高	大	死亡率	0	少	否	B			book/13-Emergencies.md
+13	27	Stay with your vehicle if lost or broken down in the desert or wilderness: report your location first, find shade and stay warm, conserve water, and do not wander off	一般	大	死亡率	多	少	是	C			book/13-Emergencies.md
+13	28	Shivering, slurred speech, and stumbling mean hypothermia: change wet clothes, wrap them up, warm the torso first, and offer warm sweet drinks without alcohol	高	大	死亡率	少	少	否	B			book/13-Emergencies.md
+13	29	If bitten by a snake, sit still, remove rings and watches, and get to a hospital quickly for antivenom—do not cut, suck, or tie off	高	大	死亡率	0	少	些	B			book/13-Emergencies.md
+13	30	Check what building you are in during an earthquake: shelter in place in code-compliant buildings; get outside if you are in a fragile old building and the door is steps away	极高	大	死亡率	0	少	否	B			book/13-Emergencies.md
+13	31	If you meet a bear, wild boar, or pack of stray dogs: do not run, back away sideways slowly	一般	中	死亡率	0	少	些	B			book/13-Emergencies.md
+13	32	Get into a hardtop vehicle or building during an outdoor thunderstorm, staying away from ridges, isolated trees, water, and metal	高	大	死亡率	0	少	些	B			book/13-Emergencies.md
+13	33	Pace high-altitude climbs by sleeping elevation, descend if symptoms worsen, and never push through	高	大	死亡率	0	中	些	A			book/13-Emergencies.md
+13	34	Remove an attached tick with fine-tipped tweezers close to the skin; do not use oil or fire	一般	中	死亡率	少	少	否	B			book/13-Emergencies.md
+13	35	Boil outdoor water before drinking: a one-minute rolling boil is enough, even at typical travel altitudes	高	中	死亡率	0	少	否	B			book/13-Emergencies.md
+13	36	If confronted by a stranger demanding money, hand it over, do not fight, note features, and call 911 once safe	一般	大	死亡率	少	少	是	C			book/13-Emergencies.md
+13	37	If you run into a group fight, back away and leave — do not break it up or film up close; call 911 from a safe distance	一般	中	自由	0	少	些	C			book/13-Emergencies.md
+13	38	If you may have been exposed to HIV, get preventive medication within 72 hours—the sooner the better	一般	大	死亡率	多	少	些	B			book/13-Emergencies.md
+13	39	Injured or out of pocket after rescuing someone: get care, document everything, and ask about WSIB, insurance and victim supports	高	大	金钱	0	中	否	C			book/13-Emergencies.md
+13	40	If a knife, rebar, or glass penetrates the body, press around the object to stop bleeding—do not pull it out	高	大	死亡率	0	少	些	B			book/13-Emergencies.md
+13	41	If you suspect a fracture, stop moving the limb, support it still, apply cold for up to 20 minutes, and do not try to straighten it yourself	高	中	死亡率	0	少	否	B			book/13-Emergencies.md
+13	42	After a sexual assault, get to a safe place and call 911; preserve evidence and get medical care as soon as possible	一般	大	自由	少	中	是	C			book/13-Emergencies.md
+13	43	If an infant under 1 year chokes and cannot cry, alternate 5 back slaps face down and 5 chest thrusts face up; do not press the abdomen	极高	大	死亡率	0	少	否	B		婴幼儿,怀孕	book/13-Emergencies.md
+13	44	If an infant under 1 year is unresponsive and not breathing normally, call emergency services on speakerphone and perform infant CPR: 30 compressions to 2 breaths	高	大	死亡率	0	中	否	B		婴幼儿,怀孕	book/13-Emergencies.md
+13	45	If a child swallows a button battery or more than one strong magnet, head straight to an emergency room with endoscopy—do not wait for it to pass, and do not induce vomiting	极高	大	死亡率	0	少	否	B		婴幼儿,孩子	book/13-Emergencies.md
+13	46	When someone is drunk, put them on their side, stay with them, and never leave them to sleep alone; call 911 if they cannot be woken, breathe slowly or irregularly, convulse, or feel cold to the touch	高	大	死亡率	0	中	些	B			book/13-Emergencies.md
+13	47	If a finger or toe is severed, press the wound to stop bleeding, wrap the severed part in damp gauze, seal it in a plastic bag, place the bag in ice water, and go to a hospital with a hand surgeon	高	中	死亡率	0	少	否	B			book/13-Emergencies.md
+13	48	If an adult tooth is knocked out completely, hold it by the crown, rinse it, put it back in if you can, store it in milk if you cannot, and see a dentist immediately; never reinsert a baby tooth	高	中	死亡率	0	少	否	B			book/13-Emergencies.md
+13	49	Go to the ER today if stool turns tarry black and sticky; call 911 if dizzy, sweating cold, or vomiting blood	一般	小	死亡率	少	中	否	B			book/13-Emergencies.md
+14	1	Turn on two-factor authentication for email, payment, and social accounts; prefer phone pop-up confirmation, with SMS codes second	极高	大	金钱	0	少	否	A			book/14-Accounts-And-Security.md
+14	2	Give your email its own password; do not reuse it on any website	高	大	金钱	0	少	些	C			book/14-Accounts-And-Security.md
+14	3	Set a screen lock on your phone and a PIN on your SIM card	极高	大	金钱	0	少	否	C			book/14-Accounts-And-Security.md
+14	4	If your phone is lost, do this in order: suspend the SIM, remote-lock the phone, change passwords, report to police, freeze bank cards	极高	大	金钱	0	少	否	C			book/14-Accounts-And-Security.md
+14	5	If your card is fraudulently charged, suspend or freeze it and report to police first, then demand compensation from the bank: proving “you made the charge” is the bank’s job	高	大	金钱	0	少	些	A			book/14-Accounts-And-Security.md
+14	6	Every so often, check logged-in devices and authorized apps on your accounts; remove what you no longer use	一般	中	金钱	0	少	些	C			book/14-Accounts-And-Security.md
+14	7	Do not tap “accept all” just to use an app: for non-essential data, refusing must not cost you the service	一般	中	自由	0	少	些	A			book/14-Accounts-And-Security.md
+14	8	You have the right to view, copy, correct, and delete your personal information; if refused, you can sue	一般	中	自由	0	少	些	A			book/14-Accounts-And-Security.md
+14	9	Facial recognition is not mandatory: if other methods can do the same job, they cannot make face scan the only option; if you refuse, they must offer alternatives	一般	中	金钱	0	少	些	A			book/14-Accounts-And-Security.md
+14	10	Avoid handing code, API keys, and private data to untrusted "AI relay services," especially when letting AI execute automated commands	一般	中	自由	少	少	些	B			book/14-Accounts-And-Security.md
+14	11	Check once a year how many phone cards and bank cards are in your name; cancel any you did not open yourself	高	中	金钱	0	少	否	C			book/14-Accounts-And-Security.md
+14	12	Before you change your number or drop the old number, rebind bank, payment, and social accounts to the new number; do not just let the old number stop for nonpayment	一般	中	金钱	0	中	否	C			book/14-Accounts-And-Security.md
+15	1	In Ontario, pay only a last-month's rent deposit (plus a refundable key deposit) — damage and pet deposits are not allowed	一般	中	金钱	0	少	些	C			book/15-Renting-And-Buying-Housing.md
+15	2	If your landlord cuts utilities, changes locks or threatens you to force you out, call 911 if in danger and get help from the LTB and a legal clinic	高	中	金钱	0	少	否	C			book/15-Renting-And-Buying-Housing.md
+15	3	Pay rent to the landlord (or their authorized agent) by traceable method, and get a receipt — never cash without proof	高	大	金钱	0	少	些	C			book/15-Renting-And-Buying-Housing.md
+15	4	Never prepay a year of rent for a discount; Ontario caps the deposit and rent increases follow the guideline	高	大	金钱	0	中	些	C			book/15-Renting-And-Buying-Housing.md
+15	5	If your rental home is sold, your tenancy normally continues with the new owner — you do not have to move just because it sold	高	中	金钱	0	少	否	C			book/15-Renting-And-Buying-Housing.md
+15	6	Before renting, verify the landlord, the unit's legality and the lawful rent; pay by traceable transfer with a memo	高	大	金钱	0	少	些	C			book/15-Renting-And-Buying-Housing.md
+15	7	When buying, deposits go in trust through your brokerage/lawyer — never wire the purchase price to an individual	高	大	金钱	0	少	些	C			book/15-Renting-And-Buying-Housing.md
+15	8	Do not rent an illegal subdivided unit or a room that is not a legal bedroom; check fire safety and occupancy rules	高	中	金钱	0	少	否	C			book/15-Renting-And-Buying-Housing.md
+15	9	Buying rural or recreational property in Ontario: check zoning, septic, water, access and title — land-use rules are the constraint	高	大	金钱	0	少	些	C			book/15-Renting-And-Buying-Housing.md
+15	10	Buying pre-construction in Ontario: check the builder, deposit trust protection, Tarion warranty and cooling-off rights before paying	高	大	金钱	0	少	些	C			book/15-Renting-And-Buying-Housing.md
+15	11	If a new-home deal falls through or financing fails, your deposit rights depend on the agreement's conditions — get a lawyer before deadlines pass	高	大	金钱	0	少	些	C			book/15-Renting-And-Buying-Housing.md
+15	12	Before signing for a new home, check floor-area definitions, upgrades and every brochure promise in the agreement itself	高	中	金钱	0	少	否	C			book/15-Renting-And-Buying-Housing.md
+15	13	If a builder delays closing or occupancy, claim delayed-closing compensation and keep every notice	一般	中	金钱	0	中	些	C			book/15-Renting-And-Buying-Housing.md
+15	14	Before buying resale, have your lawyer search title, liens, mortgages and status certificates; register the transfer on closing	一般	大	金钱	少	中	些	C			book/15-Renting-And-Buying-Housing.md
+15	15	Shop and negotiate your mortgage rate, and compare refinancing/renewal offers before signing	高	大	金钱	0	少	些	C			book/15-Renting-And-Buying-Housing.md
+15	16	For a first home, stack FHSA, RRSP Home Buyers' Plan, land-transfer-tax refunds and insured-mortgage rules before borrowing	高	大	金钱	0	中	否	C			book/15-Renting-And-Buying-Housing.md
+15	17	If a condo corporation or landlord cuts services to force payment, document it and use the Condo Authority Tribunal/LTB — do not just stop paying	一般	中	金钱	0	少	些	C			book/15-Renting-And-Buying-Housing.md
+15	18	Inspect a new home at occupancy/closing, list every defect, and claim Tarion 1/2/7-year warranty repairs on time	一般	中	金钱	0	中	否	C			book/15-Renting-And-Buying-Housing.md
+16	1	Take medications as prescribed: do not stop just because you feel better	高	大	死亡率	0	少	是	A	争议		book/16-Living-With-Chronic-Disease.md
+16	2	First get outpatient chronic special-disease certification, then file for care away from home, and hypertension, diabetes, outpatient chemo or radiotherapy, dialysis, and anti-rejection treatment can be settled directly in another region	极高	大	金钱	0	少	否	A			book/16-Living-With-Chronic-Disease.md
+16	3	Follow the follow-up intervals your doctor sets, and record each measurement in the same notebook	一般	小	死亡率	少	少	些	B			book/16-Living-With-Chronic-Disease.md
+16	4	Do not stop standard medical treatment to try remedies or supplements	高	大	死亡率	0	少	是	B			book/16-Living-With-Chronic-Disease.md
+16	5	Get up to 12 weeks of medication at once from community health centers for stable chronic conditions	高	中	时间	0	少	否	A			book/16-Living-With-Chronic-Disease.md
+16	6	Before signing a family doctor (家庭医生) contract at community level, ask which services are covered by yibao (医保) and which are out of pocket	高	中	金钱	0	少	否	A			book/16-Living-With-Chronic-Disease.md
+16	7	Once diabetes is diagnosed, have the back of the eye checked once, then on the interval the doctor sets; check the feet once a year	高	大	死亡率	少	少	些	A			book/16-Living-With-Chronic-Disease.md
+16	8	After a kidney stone, drink 2.5–3 liters of water daily and keep salt under 6 grams	高	大	死亡率	0	少	些	A			book/16-Living-With-Chronic-Disease.md
+16	9	Take long-term uric-acid-lowering medication if you have tophi, bone erosion on imaging, or at least two gout flares a year, keeping serum urate below 360 µmol/L	一般	大	死亡率	少	少	是	A			book/16-Living-With-Chronic-Disease.md
+16	10	If you have had gout, avoid gorging on meat and seafood at barbecues or gatherings, and cut back on alcohol	高	大	死亡率	0	少	些	B			book/16-Living-With-Chronic-Disease.md
+16	11	If you test positive for hepatitis B surface antigen, get a liver ultrasound and AFP test every six months, start antiviral medication if your doctor advises it, and never stop taking it on your own	一般	大	死亡率	少	少	是	A			book/16-Living-With-Chronic-Disease.md
+16	12	If diagnosed with COPD, have your doctor or pharmacist watch you use your inhaler at follow-up visits; start pulmonary rehabilitation after being hospitalized for a flare-up	一般	大	死亡率	少	中	些	A			book/16-Living-With-Chronic-Disease.md
+16	13	Screen annually for chronic kidney disease with a urine albumin-to-creatinine ratio and blood creatinine if you have diabetes (starting at 5 years for type 1) or hypertension	一般	中	死亡率	少	少	些	B			book/16-Living-With-Chronic-Disease.md
+16	14	Join a 3-year guided exercise program after surgery and chemotherapy for colon cancer	一般	大	死亡率	少	中	是	A			book/16-Living-With-Chronic-Disease.md
+17	1	While the elder is still capable, make Ontario powers of attorney for property and personal care	高	大	金钱	少	少	些	C			book/17-Elderly-At-Home.md
+17	2	Make an Ontario will and review it after life changes; a later valid will generally revokes earlier ones	高	大	金钱	0	少	些	C			book/17-Elderly-At-Home.md
+17	3	Keep the elder's money in a separate account, and set a two-person rule for large spending	高	大	金钱	0	少	些	B		老人,60岁	book/17-Elderly-At-Home.md
+17	4	Give the elder a line they can always use: “I need to go home and talk with my family”	高	中	金钱	0	少	否	B		老人,60岁	book/17-Elderly-At-Home.md
+17	5	Do not touch 'invest in elder care' pitches that make the elder pay first for cards, beds, or apartments promising returns	高	大	金钱	0	少	些	C		老人,60岁	book/17-Elderly-At-Home.md
+17	6	Reverse mortgages in Canada are regulated loans, not income: compare costs, alternatives, and effects on benefits/estate before mortgaging the home	高	大	金钱	0	少	些	C		老人,60岁	book/17-Elderly-At-Home.md
+17	7	If an elder is bedbound or severely disabled, arrange Ontario Health atHome home care, CPP/OAS/GIS review, and drug/device programs	高	大	金钱	0	中	否	C			book/17-Elderly-At-Home.md
+17	8	Treat bedsores as the top threat for a bedridden family member: use an alternating-pressure air mattress, turn them on schedule, and check bony spots daily	一般	大	死亡率	少	多	是	B			book/17-Elderly-At-Home.md
+17	9	If cataracts affect walking or driving, get an eye evaluation; OHIP covers medically necessary eye care for eligible groups	一般	中	死亡率	多	中	否	C		老人,60岁	book/17-Elderly-At-Home.md
+17	10	When an elder walks the dog, hold the leash in the palm, do not wrap it around the hand, keep the leash short, and train the dog not to lunge forward on the leash	一般	小	死亡率	少	中	些	B		老人,60岁	book/17-Elderly-At-Home.md
+17	11	Before moving into Ontario long-term care or a retirement home, verify licensing, inspection reports, fees, and the written contract	极高	大	金钱	0	少	否	C		老人	book/17-Elderly-At-Home.md
+17	12	If a parent is in hospital, check Ontario family caregiver / family medical leave and federal EI caregiver benefits	高	中	金钱	0	少	否	C		老人	book/17-Elderly-At-Home.md
+17	13	When an elder's memory keeps getting worse and daily life starts to slip, take them to a memory clinic or neurology for one check, and first rule out depression, medicines, and poor hearing or vision, causes that can be changed	一般	小	死亡率	少	中	否	B		老人,60岁	book/17-Elderly-At-Home.md
+18	1	Start by counting what you can claim: the national childcare subsidy is 3600 yuan per child per year until age 3, and the individual income tax special additional deduction is 2000 yuan per child per month	极高	大	金钱	0	少	否	A			book/18-Is-Having-Kids-Worth-It.md
+18	2	Maternity leave is 98 days; the maternity allowance is paid by the maternity insurance fund at the employer's average monthly wage for the prior year; the father's paternity leave and both parents' parental leave follow the provincial regulation	极高	大	金钱	0	少	否	A			book/18-Is-Having-Kids-Worth-It.md
+18	3	Know this rule: employers cannot cut pay or fire you for pregnancy, childbirth, or nursing	极高	大	金钱	0	少	否	A			book/18-Is-Having-Kids-Worth-It.md
+18	4	Count the time cost of raising a child by whose time is taken up, not by how hard it feels	一般	大	时间	0	多	是	C			book/18-Is-Having-Kids-Worth-It.md
+18	5	Split the money into 3 stretches: ages 0 to 3, compulsory education, and after compulsory education	一般	大	金钱	多	中	些	C			book/18-Is-Having-Kids-Worth-It.md
+18	6	Calculate the costs separately: having children for elders, for marriage, or for retirement	一般	中	金钱	0	少	些	C			book/18-Is-Having-Kids-Worth-It.md
+18	7	If you plan to wait a few more years to have a child, count the woman's age first: around 40, the chance of conceiving without treatment and the success rate of in vitro fertilization both fall markedly	高	大	死亡率	0	少	些	A			book/18-Is-Having-Kids-Worth-It.md
+19	1	Calculate Ontario overtime at 1.5x after 44 hours a week; claim unpaid wages through the Ministry of Labour	高	大	金钱	0	少	些	C			book/19-Employment-And-Work-Injury.md
+19	2	Take at least 2 weeks' vacation (3 after 5 years) and 4% vacation pay (6% after 5 years) under Ontario law	一般	中	金钱	0	少	些	C			book/19-Employment-And-Work-Injury.md
+19	3	Check probation clauses: Ontario ESA notice starts after 3 months, and probation does not erase minimums	高	中	金钱	0	少	否	C			book/19-Employment-And-Work-Injury.md
+19	4	If you are terminated, calculate ESA notice (1-8 weeks) plus severance pay if you qualify — then check contract/common law	极高	大	金钱	0	少	否	C			book/19-Employment-And-Work-Injury.md
+19	5	Pay in lieu of notice replaces working notice — make the employer show notice, severance and vacation as separate lines	高	中	金钱	0	少	否	C			book/19-Employment-And-Work-Injury.md
+19	6	Wrongful dismissal in Ontario is usually about reasonable notice, not automatic double damages	高	大	金钱	0	中	些	C			book/19-Employment-And-Work-Injury.md
+19	7	Do not resign or sign a resignation/release under pressure — it can cost EI, notice and severance	高	大	金钱	0	少	是	C			book/19-Employment-And-Work-Injury.md
+19	8	Before leaving, save your contract, pay stubs, ROE, schedules, reviews and messages about your own employment	高	大	金钱	0	少	些	C			book/19-Employment-And-Work-Injury.md
+19	9	Before dusty, noisy or chemical work, ask about hazards, training, exposure controls and health surveillance	高	大	死亡率	0	少	些	C			book/19-Employment-And-Work-Injury.md
+19	10	Dust, noise and chemical harm can be permanent: use PPE, demand controls, and refuse unsafe work through the OHSA process	高	大	死亡率	0	少	是	C			book/19-Employment-And-Work-Injury.md
+19	11	If you are injured or made ill by work, get care, tell the employer, and report to WSIB within 6 months	高	大	金钱	0	中	否	C			book/19-Employment-And-Work-Injury.md
+19	12	If you feel suddenly unwell at work, call 911 first — do not delay care to 'qualify' for benefits	极高	大	死亡率	0	少	否	C			book/19-Employment-And-Work-Injury.md
+19	13	If your employer has no WSIB coverage or tells you not to claim, report to WSIB anyway	高	大	金钱	0	中	些	C			book/19-Employment-And-Work-Injury.md
+19	14	When recovery plateaus with permanent impairment, ask WSIB about a non-economic loss (NEL) assessment	高	大	金钱	0	中	否	C			book/19-Employment-And-Work-Injury.md
+19	15	After a work-related death, survivors should claim WSIB survivor benefits promptly — funeral, monthly/lump-sum and counselling supports may apply	高	大	金钱	0	中	否	C			book/19-Employment-And-Work-Injury.md
+19	16	If you face prolonged bullying or harassment at work, document it, report in writing, and use OHSA, human-rights and reprisal routes	一般	中	死亡率	0	中	是	C			book/19-Employment-And-Work-Injury.md
+19	17	When leaving, get your final pay, vacation pay, ROE and T4 — Ontario has no separation certificate, the ROE is the key document	一般	中	金钱	0	少	些	C			book/19-Employment-And-Work-Injury.md
+19	18	Severance and retiring allowances are taxable in Canada — check withholding and RRSP transfer options before spending	极高	大	金钱	0	少	否	C			book/19-Employment-And-Work-Injury.md
+19	19	Moving provinces for work: CPP follows you, EI hours are federal, but health coverage and licences must be switched	极高	大	金钱	0	少	否	C			book/19-Employment-And-Work-Injury.md
+19	20	No written contract does not mean no rights in Ontario — ESA minimums and common law still apply; get terms in writing	高	大	金钱	0	中	些	C			book/19-Employment-And-Work-Injury.md
+19	21	If your employer fails to remit CPP/EI or deducts without remitting, check your records and report it — do not resign first	高	大	金钱	0	中	些	C			book/19-Employment-And-Work-Injury.md
+19	22	Check any training-repayment, non-compete or exit-penalty clause before signing — Ontario restricts non-competes and ESA deductions	一般	中	金钱	0	少	些	C			book/19-Employment-And-Work-Injury.md
+19	23	If your employer reassigns you or cuts pay, object in writing promptly — silent acceptance can become the new contract	一般	中	金钱	0	少	些	C			book/19-Employment-And-Work-Injury.md
+19	24	Temp-agency assignment workers: know who employs you, who pays you, and report safety issues to both agency and host	高	中	金钱	0	少	否	C			book/19-Employment-And-Work-Injury.md
+19	25	Keep your own signed copy of your employment contract; if it was blank or incomplete, create a paper trail the same day	一般	中	金钱	0	少	些	C			book/19-Employment-And-Work-Injury.md
+20	1	During infancy, put the baby to sleep on their back on a firm surface; share a room but not a bed; and do not place any soft items in the crib or bed	高	大	死亡率	0	少	是	A		婴幼儿,怀孕	book/20-Newborn.md
+20	2	Give the first dose of hepatitis B vaccine within 24 hours of birth	极高	大	死亡率	0	少	否	A		婴幼儿,怀孕	book/20-Newborn.md
+20	3	Complete all routine childhood vaccinations on schedule: they are entirely free, and missed doses only need to be caught up, not restarted	高	大	死亡率	0	中	否	A		婴幼儿,孩子,怀孕	book/20-Newborn.md
+20	4	For the first 6 months, feed only breast milk, not even water; from 6 months add complementary foods and keep breastfeeding	一般	中	死亡率	0	多	是	A		婴幼儿,怀孕	book/20-Newborn.md
+20	5	Prepare powdered infant formula with water at or above 70 °C, especially for preterm, low-birth-weight, or infants under 2 months old; cool before feeding and discard leftovers	高	大	死亡率	0	少	些	A		婴幼儿,怀孕	book/20-Newborn.md
+20	6	Do not feed honey to a child under 1 year of age	高	中	死亡率	0	少	否	A		婴幼儿,怀孕	book/20-Newborn.md
+20	7	The vitamin K shot at birth has to be given	极高	大	死亡率	0	少	否	B		婴幼儿,怀孕	book/20-Newborn.md
+20	8	If an infant under 3 months reaches 38 °C, go to the hospital directly and do not watch at home	高	大	死亡率	少	少	否	A		婴幼儿,怀孕	book/20-Newborn.md
+20	9	No matter how tired or angry you are, never shake a baby	高	大	死亡率	0	少	是	B		婴幼儿,怀孕	book/20-Newborn.md
+20	10	Choose diapers by three things, not the brand: fit, how often you change them, and whether they failed safety spot-checks	一般	中	金钱	少	少	否	C		婴幼儿,怀孕	book/20-Newborn.md
+20	11	Follow the "borrow, buy used, buy new" order for bulky baby gear, buy a new mattress, and verify a used car seat before use	一般	中	金钱	少	少	些	C		婴幼儿,怀孕	book/20-Newborn.md
+20	12	If a child has severe eczema or egg allergy, do not avoid peanuts—introduce them early under medical guidance, but never give whole peanuts	高	大	死亡率	少	少	否	A		婴幼儿,怀孕	book/20-Newborn.md
+20	13	Watch for warning signs of newborn jaundice: go to the emergency room immediately if yellowing starts within 24 hours of birth or the baby is hard to wake and will not feed; get checked promptly if yellowing worsens or stool turns pale	高	大	死亡率	少	少	否	B		婴幼儿,怀孕	book/20-Newborn.md
+20	14	If you are eating vegetarian while pregnant or breastfeeding, take vitamin B12 or eat fortified foods; the child's complementary foods need animal foods, and if you insist on a fully vegan diet, see a doctor first	一般	中	死亡率	少	少	些	B	争议	怀孕,婴幼儿	book/20-Newborn.md
+20	15	When buying things for an infant, do not buy a wheeled baby walker; if you want a place to sit and play, use a stationary activity center with no wheels, or a play yard	高	中	死亡率	0	少	否	B		婴幼儿,怀孕	book/20-Newborn.md
+20	16	Give infants 400 IU of vitamin D daily from birth, especially if breastfed; full-term babies usually don't need extra calcium in the first 6 months	一般	中	死亡率	少	少	些	B		婴幼儿,怀孕	book/20-Newborn.md
+20	17	Run cold water first then add hot for baby baths, test with your inner wrist or elbow before putting the child in; set on-demand water heaters below 50 °C	一般	中	死亡率	0	少	些	B		婴幼儿,怀孕	book/20-Newborn.md
+21	1	Before you leave, check Global Affairs Canada Travel Advice and Advisories and do not go where Canada says 'Avoid all travel'	极高	大	死亡率	0	少	否	C			book/21-Travel-And-Abroad-Safety.md
+21	2	Register with Registration of Canadians Abroad (ROCA) and save Global Affairs emergency contacts in your phone and wallet	高	中	自由	0	少	否	C			book/21-Travel-And-Abroad-Safety.md
+21	3	Know what Canadian consular help can and cannot do: it can assist and visit, it cannot override local law or pay your bills	高	中	金钱	0	少	否	C			book/21-Travel-And-Abroad-Safety.md
+21	4	Buy travel insurance covering overseas medical care and medical evacuation; OHIP coverage abroad is very limited	高	大	金钱	少	少	否	C			book/21-Travel-And-Abroad-Safety.md
+21	5	Treat every 'high-paying job overseas' as a scam until verified; forced-labour/telecom-fraud compounds are a real risk	高	大	自由	0	少	些	C			book/21-Travel-And-Abroad-Safety.md
+21	6	Canada has no annual overseas-withdrawal cap, but declare large amounts of currency/monetary instruments when entering/leaving Canada	一般	中	金钱	0	少	些	C			book/21-Travel-And-Abroad-Safety.md
+21	7	Photograph passport/visa/ID and store copies securely; if lost abroad, report to local police and contact the nearest Canadian office	高	中	金钱	0	少	否	C			book/21-Travel-And-Abroad-Safety.md
+21	8	Confirm licence rules before driving abroad; get an International Driving Permit only from CAA and check insurance	极高	大	自由	0	少	否	C			book/21-Travel-And-Abroad-Safety.md
+21	9	Before using an immigration/study/visa agent, verify they are authorized (RCIC/lawyer) and never pay for guaranteed visas	高	中	自由	0	少	否	C			book/21-Travel-And-Abroad-Safety.md
+21	10	Do not issue invitation letters for strangers or lend your name/documents for immigration paperwork	一般	中	自由	0	少	些	C			book/21-Travel-And-Abroad-Safety.md
+21	11	Before you leave the country, send your itinerary, where you will stay, and who is traveling with you to a family member, and agree how often you will make contact	高	中	死亡率	0	少	否	C			book/21-Travel-And-Abroad-Safety.md
+21	12	Before you take medicine abroad, check the destination's rules: cold and cough medicines that contain pseudoephedrine or codeine, and sleeping pills, psychiatric drugs, and strong painkillers, should be in the original pack, with a prescription or a doctor's note, and only in the amount you will use yourself	极高	大	自由	0	少	否	A			book/21-Travel-And-Abroad-Safety.md
+21	13	When returning to Canada, declare food, plants, animals, and animal products; many meats/fruits/seeds are restricted or prohibited	高	中	自由	0	少	否	C			book/21-Travel-And-Abroad-Safety.md
+22	1	Check where the emergency exits are before entering a KTV, bar, or escape room; if they’re locked or blocked, pick another venue	极高	大	死亡率	0	少	否	A			book/22-How-To-Relax.md
+22	2	Ask for the price list before you order; entertainment venues must show prices, and do not accept "play first, settle later"	一般	中	金钱	0	少	些	A			book/22-How-To-Relax.md
+22	3	If someone at the venue hands you "something," leave at once. Sheltering drug use and supplying drugs are not "helping a friend"	高	大	自由	0	少	些	A			book/22-How-To-Relax.md
+22	4	Do not eat candy or snacks from strangers, do not drink a beverage that has left your sight, and do not take a vape cartridge someone hands you	极高	大	自由	0	少	否	A			book/22-How-To-Relax.md
+22	5	Do not go to scripted murder-mystery games (剧本杀, jubensha) or escape rooms opened in a residential building or on basement level 2 or below	高	中	死亡率	0	少	否	A			book/22-How-To-Relax.md
+22	6	Going for a brisk walk or a jog when feeling down: the effect size of exercise on depression is proportional to its intensity	一般	大	死亡率	0	中	是	A			book/22-How-To-Relax.md
+22	7	When anxiety is bad enough to disrupt daily life, a mindfulness-based stress reduction course is not worse than a commonly used anti-anxiety drug	一般	大	死亡率	少	多	是	A			book/22-How-To-Relax.md
+22	8	To ease off on the spot, use 5 minutes of "cyclic sighing": 2 inhales, then a long exhale	高	中	死亡率	0	少	否	B			book/22-How-To-Relax.md
+22	9	Treat regular meetups as a health expense, not just a backup for bad moods: people who rarely socialize face higher mortality, though cause and effect remain unclear	一般	大	死亡率	少	中	些	A			book/22-How-To-Relax.md
+22	10	Factor nearby greenery into where you live, but don't expect park visits to extend your life	一般	小	死亡率	0	少	否	A			book/22-How-To-Relax.md
+22	11	After drinking, do not soak in a hot spring or take a sauna, and do not take a hot bath at home either	一般	中	死亡率	0	少	些	B			book/22-How-To-Relax.md
+22	12	Wear a helmet when skiing, snowboarding, roller skating, or mountain biking	高	大	死亡率	少	少	否	A			book/22-How-To-Relax.md
+22	13	After 50, pick up a hobby and stick with it, but do not use it to replace treatment for depression	一般	小	死亡率	少	中	些	A			book/22-How-To-Relax.md
+23	1	Under 16, "going to work" is not an option: employers face a 5,000-yuan monthly fine, and anyone willing to hire you is operating illegally	极高	大	自由	0	少	否	A			book/23-Which-Skills-To-Learn.md
+23	2	Put "whether schooling is useful" into the mortality account as well: each extra year of education cuts adult death risk by about 1.9%	一般	小	死亡率	0	多	是	A			book/23-Which-Skills-To-Learn.md
+23	3	Before you judge whether "credentials have been devalued," look at the national education structure: only 15467 people per 100000 have a college education (2020 census; 2025 sample estimate about 19%)	高	中	金钱	0	少	否	A			book/23-Which-Skills-To-Learn.md
+23	4	Run the policy math first: most vocational school tuition is waived, with a 2300‑yuan grant and up to 20000 yuan in student loans per year	极高	大	金钱	0	少	否	A			book/23-Which-Skills-To-Learn.md
+23	5	Failing to get into regular high school doesn’t mean your path ends: secondary vocational schools offer linked admission programs and separate exams, and employers can lower educational requirements for skilled roles	高	中	金钱	0	少	否	A			book/23-Which-Skills-To-Learn.md
+23	6	Turn "study or go to work" into a sum: set the three years of wages you would earn by going to work now against the yearly income gap that more schooling would bring over the decades after	高	中	金钱	0	少	否	B			book/23-Which-Skills-To-Learn.md
+23	7	Keep this baseline in mind: on average worldwide, the private return to one more year of education (the part that lands on your own income) is about 9% a year	极高	大	金钱	0	少	否	A			book/23-Which-Skills-To-Learn.md
+23	8	Before you spend money on a certificate, check whether it is on the National Vocational Qualification Catalogue or on the list of evaluation agencies filed with the Ministry of Human Resources and Social Security	高	中	金钱	0	少	否	A			book/23-Which-Skills-To-Learn.md
+23	9	It’s best to use government subsidies for training — don’t jump straight to paying for commercial courses out of pocket	一般	中	金钱	0	中	些	A			book/23-Which-Skills-To-Learn.md
+23	10	When picking a skill to learn, prioritize those that require hands-on work and on-the-spot judgment — these are the hardest for automation to replace	极高	大	金钱	0	少	否	B			book/23-Which-Skills-To-Learn.md
+23	11	Check first whether a skill has an official grading system and if those grades can translate into pay raises	高	中	金钱	0	少	否	B			book/23-Which-Skills-To-Learn.md
+23	12	Do not mistake online claims of high wages for labor shortages: check local catalogs of in-demand occupations and training subsidies	高	中	金钱	0	少	否	C			book/23-Which-Skills-To-Learn.md
+23	13	For the same cost and time, prioritize short-duration programs that lead directly to employment	一般	中	金钱	少	中	些	C			book/23-Which-Skills-To-Learn.md
+23	14	When you finish studying, close the book and test yourself first; do not go back and reread	高	大	时间	0	少	些	A			book/23-Which-Skills-To-Learn.md
+23	15	Spread the same time over several days; do not finish it in one sitting	高	大	时间	0	少	些	A			book/23-Which-Skills-To-Learn.md
+23	16	Do not treat highlighting, rereading, and writing summaries as your main study methods	一般	中	时间	0	少	些	A			book/23-Which-Skills-To-Learn.md
+23	17	Mix several kinds of problems; do not do twenty of one kind in a row	一般	中	时间	0	少	些	A			book/23-Which-Skills-To-Learn.md
+23	18	Do not pick a study method by "I am a visual learner, he is an auditory learner"	一般	小	时间	0	少	否	A			book/23-Which-Skills-To-Learn.md
+23	19	For material you must memorize, test yourself with questions in the form you will use later; do not count a verbatim run-through as done	一般	中	时间	0	少	些	A			book/23-Which-Skills-To-Learn.md
+23	20	First, figure out which professional series and level you belong to, then find the right application channels based on your employer type	一般	小	时间	0	少	否	A			book/23-Which-Skills-To-Learn.md
+23	21	Junior and intermediate titles in fields such as accounting are earned by a national unified exam; first check education and years of work before you register	一般	小	时间	少	中	些	A			book/23-Which-Skills-To-Learn.md
+23	22	Do not hire an agent to get a title for you, do not buy ghostwritten papers, and do not fake materials: once verified the title is revoked and a 3-year integrity record is kept	高	中	自由	0	少	否	A			book/23-Which-Skills-To-Learn.md
+23	23	Getting a professional title does not automatically mean a salary raise: first find out whether your employer uses a post-based quota system or if the title alone doesn’t guarantee a post or raise	一般	小	金钱	0	少	否	B			book/23-Which-Skills-To-Learn.md
+23	24	Weighing a master's degree after college: count tuition and two to three years of lost wages first, then check your major's actual premium; working professionals can choose part-time programs with equal credential validity	极高	大	金钱	0	少	否	B	争议		book/23-Which-Skills-To-Learn.md
+23	25	Should you get a PhD after a master's degree? Only pursue one if your target role explicitly requires it, and factor in the mental toll beforehand	极高	大	金钱	0	少	否	B			book/23-Which-Skills-To-Learn.md
+24	1	For common illness in Ontario, start with your family doctor/nurse practitioner, walk-in clinic, pharmacist, or Health811—not the ER	一般	中	金钱	0	少	些	C			book/24-Seeing-The-Doctor.md
+24	2	OHIP has no hospital-level reimbursement percentage: medically necessary insured services are paid by OHIP, drugs/dental/eyeglasses often are not	一般	中	金钱	0	少	些	C			book/24-Seeing-The-Doctor.md
+24	3	Use referrals from primary care to reach specialists; do not pay scalpers for appointments	一般	中	时间	0	中	否	C			book/24-Seeing-The-Doctor.md
+24	4	Care in another province: reciprocal billing covers many hospital/physician services, but check before elective/out-of-province care	高	中	金钱	0	少	否	C			book/24-Seeing-The-Doctor.md
+24	5	After every visit, keep your own copy of the records, the test reports, and the images	一般	中	金钱	0	少	些	A			book/24-Seeing-The-Doctor.md
+24	6	If you doubt treatment, request your records, seek a second opinion, and complain to the hospital/college—Ontario has no record-sealing ritual	一般	中	金钱	0	少	些	C			book/24-Seeing-The-Doctor.md
+24	7	For a severe injury or illness, go straight to the emergency triage desk, and do not queue at the registration window	高	中	时间	0	少	否	A			book/24-Seeing-The-Doctor.md
+24	8	Emergency care in Ontario hospitals is triaged by need; lack of money/OHIP card should not delay life-saving treatment, but bills can follow for uninsured people	高	中	金钱	0	少	否	C			book/24-Seeing-The-Doctor.md
+24	9	Disability/benefit assessments (ODSP, CPP disability, DTC, WSIB, insurance) each have their own medical criteria and timing	一般	大	金钱	少	中	些	C			book/24-Seeing-The-Doctor.md
+24	10	After treatment, apply for the right Canadian supports: ODSP, CPP disability, Disability Tax Credit/RDSP, Assistive Devices, home care	一般	中	金钱	少	中	些	C			book/24-Seeing-The-Doctor.md
+24	11	Thank clinicians with letters/cards, not cash gifts; Ontario hospitals/professionals restrict gifts that could influence care	高	中	金钱	0	少	否	C			book/24-Seeing-The-Doctor.md
+24	12	Before an implant/device procedure, ask what OHIP covers, what you pay (e.g., lens/device upgrades), and get the quote in writing	高	中	金钱	0	少	否	C			book/24-Seeing-The-Doctor.md
+24	13	If a prescribed drug is not covered, ask about Ontario Drug Benefit, Trillium, Exceptional Access, generics, or manufacturer programs	极高	大	金钱	0	少	否	C			book/24-Seeing-The-Doctor.md
+24	14	Virtual care in Ontario: OHIP covers medically necessary virtual physician visits; know when in-person assessment is needed	高	中	时间	0	少	否	C			book/24-Seeing-The-Doctor.md
+24	15	Request itemized bills for uninsured services, confirm self-pay items before consenting, and dispute errors with the provider/insurer	一般	中	金钱	0	少	些	C			book/24-Seeing-The-Doctor.md
+25	1	If someone dies at home or outdoors in Ontario, call 911/police for unexpected or unattended deaths and do not disturb the scene	高	中	自由	0	少	否	C			book/25-After-Someone-Dies.md
+25	2	The Ontario Medical Certificate of Death and Statement of Death drive everything: funeral home usually registers the death and orders certificates	高	中	时间	0	少	否	C			book/25-After-Someone-Dies.md
+25	3	Use a licensed Ontario funeral establishment for transfer, storage, cremation/burial; compare price lists before signing	高	中	金钱	0	少	否	C			book/25-After-Someone-Dies.md
+25	4	Disagreement over cause of death: ask the coroner about investigation/autopsy promptly and request records	高	大	金钱	0	少	些	C			book/25-After-Someone-Dies.md
+25	5	Cancel/notify documents and benefits after a death: Service Canada (CPP/OAS), CRA, OHIP/ServiceOntario, banks, insurers, utilities, subscriptions	一般	小	时间	0	少	否	C			book/25-After-Someone-Dies.md
+25	6	Funeral costs in Ontario: separate essential services from optional merchandise and get the contract/price list in writing	高	中	金钱	0	少	否	C			book/25-After-Someone-Dies.md
+25	7	If a funeral provider bundles, upsells, or bills beyond the contract, document it and complain to the Bereavement Authority of Ontario	一般	中	金钱	0	少	些	C			book/25-After-Someone-Dies.md
+25	8	Verify Ontario funeral directors/establishments are licensed before paying deposits	高	中	金钱	0	少	否	C			book/25-After-Someone-Dies.md
+25	9	Claim scattered benefits: CPP death benefit ($2,500, possible $2,500 top-up), survivor/children's benefits, workplace pensions/insurance, final tax refunds	高	大	金钱	0	中	否	C			book/25-After-Someone-Dies.md
+25	10	Estate trustee handles the deceased's accounts and personal information; close relatives do not automatically get access	一般	中	自由	0	少	些	C			book/25-After-Someone-Dies.md
+25	11	Heirs are generally not personally liable for a deceased relative's debts beyond estate assets—do not pay from your own pocket without advice	极高	大	金钱	0	少	否	C			book/25-After-Someone-Dies.md
+25	12	Ontario probate: Certificate of Appointment of Estate Trustee (or Small Estate Certificate up to $150,000) and Estate Administration Tax	一般	中	金钱	0	中	否	C			book/25-After-Someone-Dies.md
+26	1	Route marketplace payments through licensed payment processors; do not hold sellers'/buyers' funds yourself without advice	高	大	自由	0	中	否	C			book/26-Building-A-Website-Or-Platform.md
+26	2	Most Canadian websites need business registration and tax compliance, not a China-style operating licence; regulated activities need sector licences	一般	大	自由	多	多	否	C			book/26-Building-A-Website-Or-Platform.md
+26	3	Live streaming in Canada: no online-culture licence, but copyright, advertising, privacy, gambling, and platform rules apply	一般	大	自由	多	多	否	C			book/26-Building-A-Website-Or-Platform.md
+26	4	No ICP/app filing in Canada: register the business, domain, app-store accounts, taxes, and privacy/terms before launch	一般	中	自由	0	中	否	C			book/26-Building-A-Website-Or-Platform.md
+26	5	Marketplace sellers: verify identity, collect tax information, issue records, and meet CRA platform-reporting and consumer-law duties	一般	大	自由	0	多	些	C			book/26-Building-A-Website-Or-Platform.md
+26	6	Moderate user content: publish rules, provide reporting, act on illegal content, and preserve evidence for police where needed	一般	大	自由	少	多	是	C			book/26-Building-A-Website-Or-Platform.md
+26	7	Real-name rules in Canada are sector-specific: collect only identity data you need and protect it under PIPEDA	一般	中	自由	少	中	否	C			book/26-Building-A-Website-Or-Platform.md
+26	8	Children online in Canada: age-appropriate design, parental consent where required, no exploitative tipping/loot mechanics aimed at minors	一般	中	自由	0	中	否	C			book/26-Building-A-Website-Or-Platform.md
+26	9	Copyright notices in Canada use notice-and-notice through ISPs; platforms should have takedown/counter-notice processes	一般	中	金钱	0	中	否	C			book/26-Building-A-Website-Or-Platform.md
+26	10	Cross-border personal-information transfers are allowed under PIPEDA with accountability—use contracts, safeguards, and transparency	一般	中	自由	0	中	否	C			book/26-Building-A-Website-Or-Platform.md
+26	11	Choose hosting by downtime tolerance, who operates it, security/compliance, then price	一般	中	金钱	少	中	否	C			book/26-Building-A-Website-Or-Platform.md
+26	12	If user data is breached, contain it, assess real risk of significant harm, report to the Privacy Commissioner and notify individuals where PIPEDA requires, and call police for attacks	一般	中	自由	0	中	否	C			book/26-Building-A-Website-Or-Platform.md
+26	13	Auto-renewing memberships in Canada: clear price/renewal disclosure, express consent, reminders, and easy cancellation	高	中	自由	0	少	否	C			book/26-Building-A-Website-Or-Platform.md
+27	1	Start taking 0.4 mg of folic acid daily before pregnancy and continue through the first 3 months	高	大	死亡率	0	少	些	A		怀孕	book/27-Pregnancy-And-Birth.md
+27	2	Book early prenatal care in Ontario with a family doctor, obstetrician, or registered midwife—OHIP covers insured prenatal care	一般	中	死亡率	0	中	否	C		怀孕	book/27-Pregnancy-And-Birth.md
+27	3	At the first prenatal visit, get the three tests for HIV, syphilis, and hepatitis B; if HIV is found, free prevention of mother-to-child transmission is available	极高	大	死亡率	0	少	否	A		怀孕	book/27-Pregnancy-And-Birth.md
+27	4	Do not smoke or drink at all during pregnancy, and keep smoking out of the house	高	大	死亡率	0	少	是	A		怀孕	book/27-Pregnancy-And-Birth.md
+27	5	Take daily low-dose aspirin after 12 weeks of pregnancy if at high risk for preeclampsia, as directed by a doctor	一般	中	死亡率	少	少	些	A		怀孕	book/27-Pregnancy-And-Birth.md
+27	6	At 24 weeks of pregnancy or later, get one gestational diabetes screen; do not skip it because drinking the sugar water is a bother	一般	中	死亡率	少	少	否	A		怀孕	book/27-Pregnancy-And-Birth.md
+27	7	Memorize the "go to the hospital immediately" red flags—they apply during pregnancy and up to a year postpartum	极高	大	死亡率	0	少	否	A		怀孕	book/27-Pregnancy-And-Birth.md
+27	8	If your water breaks, call your provider/labour unit or 911 for red flags; note time, colour, and baby movement	极高	大	死亡率	0	少	否	C		怀孕	book/27-Pregnancy-And-Birth.md
+27	9	Ask for labor analgesia — it does not raise the risk of C-section	一般	中	时间	少	少	些	A		怀孕	book/27-Pregnancy-And-Birth.md
+27	10	Do not request a C-section without medical need or just to pick an auspicious date	一般	中	死亡率	0	少	些	A		怀孕	book/27-Pregnancy-And-Birth.md
+27	11	Confirm EI maternity/parental benefits and job-protected leave, not maternity insurance: 15 weeks maternity at 55%, then standard/extended parental	高	中	金钱	0	少	否	C		怀孕	book/27-Pregnancy-And-Birth.md
+27	12	Register the Ontario birth within 30 days using the 5-in-1 newborn bundle; choose the legal name carefully	高	中	时间	0	少	否	C		怀孕,婴幼儿	book/27-Pregnancy-And-Birth.md
+27	13	Do Not Refuse Newborn Heel-Prick and Hearing Screenings	高	大	死亡率	少	少	否	A		怀孕,婴幼儿	book/27-Pregnancy-And-Birth.md
+27	14	Enroll your newborn for OHIP through the hospital/midwife infant-registration form and apply for Canada Child Benefit promptly	一般	中	金钱	少	少	否	C		怀孕,婴幼儿	book/27-Pregnancy-And-Birth.md
+27	15	Register your newborn's birth with ServiceOntario within 30 days—not at a police station	一般	小	自由	0	少	否	C		怀孕,婴幼儿	book/27-Pregnancy-And-Birth.md
+27	16	Do not skip postpartum follow-up (often around 6 weeks, earlier if needed) including mood, bleeding, feeding, and contraception review	一般	中	死亡率	0	少	些	C		怀孕	book/27-Pregnancy-And-Birth.md
+27	17	Do not give away your cat during pregnancy: have someone else scoop the litter daily, cook meat thoroughly, and wear gloves in soil	一般	中	死亡率	0	少	些	B		怀孕	book/27-Pregnancy-And-Birth.md
+27	18	Get an inactivated flu shot during pregnancy if flu season hits; get it at any stage, and avoid nasal sprays	高	大	死亡率	少	少	否	A		怀孕	book/27-Pregnancy-And-Birth.md
+27	19	Sleep on your side after 28 weeks of pregnancy — either side works, avoid sleeping on your back	高	大	死亡率	0	少	些	B		怀孕	book/27-Pregnancy-And-Birth.md
+27	20	Use contraception as soon as sex resumes after childbirth; breastfeeding is not birth control—wait at least 18 months before conceiving again, and the WHO recommends at least 2 years	一般	中	死亡率	少	少	些	B	争议	怀孕	book/27-Pregnancy-And-Birth.md
+27	21	During pregnancy, do not eat unpasteurized milk or soft cheese, cold cooked deli foods and braised foods, or cold-smoked fish, and heat cooked food and leftovers taken from the fridge through before eating	一般	中	死亡率	0	少	些	B		怀孕	book/27-Pregnancy-And-Birth.md
+28	1	Do not use extreme dieting, fasting, or making yourself vomit to control weight. If you want to lose weight, lose it on the exercise side	极高	大	死亡率	0	少	否	A			book/28-Do-Not-Ruin-Health-For-Looks.md
+28	2	Two things to check before getting injections, thread lifts, or surgery: does the facility’s license list “medical aesthetics,” and is the practitioner a licensed attending physician?	极高	大	死亡率	0	少	否	A			book/28-Do-Not-Ruin-Health-For-Looks.md
+28	3	Avoid facial fillers in the nasal bridge and entire nose, glabella, forehead, and nasolabial folds, and never seek unlicensed injections to save money	极高	大	死亡率	0	少	否	B			book/28-Do-Not-Ruin-Health-For-Looks.md
+28	4	Do not buy weight-loss pills, slimming coffees, diet candies, or enzyme plums (prunes claimed to be soaked in enzymes) promising "rapid weight loss"	高	大	死亡率	0	少	些	A			book/28-Do-Not-Ruin-Health-For-Looks.md
+28	5	Do not use anabolic steroids ("muscle injections" or oral pills) to build muscle	高	大	死亡率	0	少	些	A			book/28-Do-Not-Ruin-Health-For-Looks.md
+28	6	If you take a weight-loss drug, or a weight-loss injection such as semaglutide, get the prescription at a hospital and raise the dose and come back for checks as the doctor arranges. Do not buy from an online shop that ships without a prescription, and do not get injected at a beauty salon	一般	中	死亡率	少	中	否	B			book/28-Do-Not-Ruin-Health-For-Looks.md
+28	7	Use sex-hormone drugs only when a doctor prescribes them and checks you on a schedule. Do not buy them online, and do not raise the dose yourself	一般	中	死亡率	少	中	否	A			book/28-Do-Not-Ruin-Health-For-Looks.md
+28	8	If feeling that you look ugly has reached the point of checking the mirror over and over and thinking over and over about changing it, get a body-image assessment before you talk about surgery	一般	中	死亡率	少	中	些	B			book/28-Do-Not-Ruin-Health-For-Looks.md
+28	9	To straighten teeth, have a doctor with orthodontic qualifications examine you in person, and go back on schedule. Do not buy aligners online and wear them at home	一般	小	死亡率	少	中	些	C			book/28-Do-Not-Ruin-Health-For-Looks.md
+28	10	Before you buy a spot-fading whitening cream, take the «国妆特字» number on the package and check it on the National Medical Products Administration website. Do not use a spot-fading cream sold by a WeChat reseller, or one the beauty salon mixed itself	一般	中	死亡率	0	少	些	B			book/28-Do-Not-Ruin-Health-For-Looks.md
+29	1	Do not stay alone in the first few days after losing a loved one; keep taking meds for heart disease, hypertension, or diabetes; call emergency services for crushing chest pain	极高	大	死亡率	0	少	否	A			book/29-After-A-Major-Blow.md
+29	2	On the week you receive a cancer diagnosis, don’t go alone to pick up the results — postpone non‑treatment decisions	极高	大	死亡率	0	少	否	A			book/29-After-A-Major-Blow.md
+29	3	After losing your job, lock in your daily routine, yibao (basic medical insurance), and job search schedule instead of staying home all day	高	大	死亡率	0	少	些	A			book/29-After-A-Major-Blow.md
+29	4	Seek professional help if a loved one dies by suicide, accident, or homicide—do not tough it out alone	高	大	死亡率	0	少	些	A			book/29-After-A-Major-Blow.md
+29	5	In the first six months after losing a spouse, have one designated person keep track of meals, sleep, chronic disease medications, and follow-up appointments	高	大	死亡率	0	少	些	A			book/29-After-A-Major-Blow.md
+29	6	If you have neither family nor friends, replace "the person watching over you" with three things: a neighbor who can enter your home, the community check-in list, and emergency contacts in your phone	一般	中	死亡率	0	少	些	B			book/29-After-A-Major-Blow.md
+29	7	After a parent dies, tell the child the truth, and let the child attend the farewell	高	大	死亡率	0	少	些	B			book/29-After-A-Major-Blow.md
+29	8	Still stuck in grief after half a year, unable to move on — when to see a psychiatrist or clinical psychologist	一般	大	死亡率	少	中	些	A			book/29-After-A-Major-Blow.md
+29	9	Do not start by paying for grief counseling; first see whether your grief is really stuck (the signs in item 8)	高	中	金钱	0	少	否	A			book/29-After-A-Major-Blow.md
+29	10	After a separation or a divorce, do not drop yibao (医保 — basic medical insurance), and do not get through it on alcohol	一般	中	死亡率	0	少	些	A			book/29-After-A-Major-Blow.md
+29	11	Call or text 988 for crisis support, Kids Help Phone for minors and teens; for medical care, see a doctor or psychiatrist	高	中	金钱	0	少	否	C			book/29-After-A-Major-Blow.md
+29	12	In the first months after a blow, push back every big decision that cannot be undone	一般	中	金钱	0	少	些	B			book/29-After-A-Major-Blow.md
+29	13	Do not treat death as a way out of debt: life insurance does not pay within two years, work injury claims do not apply, and debts are still deducted from the estate first	极高	大	金钱	0	少	否	A			book/29-After-A-Major-Blow.md
+29	14	Do not rely on an immediate one-off debriefing after a crash, assault, or disaster; if nightmares, flashbacks, and severe hyperarousal persist after a month, seek trauma-focused psychotherapy in psychiatry	一般	大	死亡率	少	中	些	A			book/29-After-A-Major-Blow.md
+30	1	Go to the hospital immediately if a child reports sudden, worsening severe pain—do not make them tough it out until school is over	极高	大	死亡率	0	少	否	A		孩子	book/30-School-Age-Kids.md
+30	2	Do not delay necessary medical treatments just to "wait until exams are over" — some treatment windows follow bone growth, not exam schedules	高	大	死亡率	0	少	是	A		孩子	book/30-School-Age-Kids.md
+30	3	Report school bullying the same day and demand written action; call the police directly if it involves physical violence, extortion, or spreading rumors	高	大	死亡率	0	少	些	A		孩子	book/30-School-Age-Kids.md
+30	4	Have the child spend at least 2 hours outdoors each day — among unpaid, drug-free options, this is the only myopia-prevention method backed by randomized trials	高	大	死亡率	0	中	些	A		孩子	book/30-School-Age-Kids.md
+30	5	No screens for ages 0–3, avoid screens for ages 3–6, and cap non-study use at 1 hour a day for school students	一般	中	死亡率	0	少	是	B		婴幼儿,孩子	book/30-School-Age-Kids.md
+30	6	Treat myopia as lasting structural damage: higher diopters mean greater lifetime risks of retinal detachment, macular degeneration, and glaucoma	极高	大	死亡率	0	少	否	A		孩子	book/30-School-Age-Kids.md
+30	7	Take a close look at your child’s annual school health report and follow up on any abnormalities right away	高	中	死亡率	0	少	否	B		孩子	book/30-School-Age-Kids.md
+30	8	Screen kids aged 12 to 18 for depression once based on US preventive guidelines; do not treat school mental health surveys as a diagnosis	高	中	死亡率	0	少	否	B		孩子	book/30-School-Age-Kids.md
+30	9	Do not buy products or services that claim to "cure myopia" or "reduce prescriptions"	高	中	金钱	0	少	否	B		孩子	book/30-School-Age-Kids.md
+30	10	Clear rules exist for sleep, homework, sports, and rankings; if schools fail to comply, parents can raise the issue	一般	中	时间	0	少	些	B		孩子	book/30-School-Age-Kids.md
+30	11	If a child cannot keep going, they can take leave; the school must keep their enrollment, up to 1 year	一般	中	时间	0	少	些	B		孩子	book/30-School-Age-Kids.md
+30	12	If poor vision is detected, go to the hospital for cycloplegic refraction and follow up at the recommended intervals as advised by the doctor	一般	中	死亡率	少	少	否	B		孩子	book/30-School-Age-Kids.md
+30	13	Get dental sealants once permanent molars come in	一般	中	死亡率	少	少	否	A		孩子	book/30-School-Age-Kids.md
+30	14	If a child loves games, first check whether sleep, homework, and going outdoors are being squeezed out — do not only watch how long they play	一般	小	时间	0	少	些	B		孩子	book/30-School-Age-Kids.md
+30	15	If your child says they are attracted to the same sex, do not scold them, throw them out, or send them to "conversion therapy": how the family responds affects suicide risk	高	大	死亡率	0	少	些	B		孩子	book/30-School-Age-Kids.md
+30	16	When disciplining, do not hit, and do not yell or call them stupid: children often hit or yelled at have more behavior and mood problems	一般	中	死亡率	0	少	是	A		婴幼儿,孩子	book/30-School-Age-Kids.md
+30	17	Take a parenting class that teaches concrete techniques if your child is hard to manage and you keep resorting to yelling or hitting	一般	中	死亡率	0	中	些	A		孩子	book/30-School-Age-Kids.md
+30	18	Do not send a child to a closed “internet-addiction school” or “special training camp”: the law bans harming body or mind to treat internet addiction, and children have already been locked up until they died	高	大	死亡率	0	少	些	C		孩子	book/30-School-Age-Kids.md
+30	19	Teach children about private body parts, to speak up if touched or sworn to secrecy; believe them first without scolding, then call the police and seek medical care	一般	小	死亡率	0	少	些	B		孩子	book/30-School-Age-Kids.md
+30	20	Keep children under 12 off roads on bicycles and under 16 off electric bicycles: parents pay for crashes, and may bear fault even when hit	高	大	金钱	0	中	些	B		孩子	book/30-School-Age-Kids.md
+30	21	If a child hits their head during sports and gets a headache, dizziness, or feels dazed, pull them from play for the rest of the day; seek emergency care immediately if they vomit repeatedly, grow increasingly drowsy, or their headache worsens	高	大	死亡率	0	少	些	B		孩子	book/30-School-Age-Kids.md
+31	1	After 18 in Ontario, compare university, college, apprenticeship/trades, work, and gap-year paths by admission, cost, and completion requirements	高	中	时间	0	少	否	C			book/31-Paths-After-Eighteen.md
+31	2	Canada has no conscription or military-service registration at 18; joining the Canadian Armed Forces is voluntary	一般	中	时间	0	多	是	C			book/31-Paths-After-Eighteen.md
+31	3	Refusing voluntary military service has no penalty in Canada; the real risks are contracts, training commitments, and release rules once enrolled	极高	大	自由	0	少	否	C			book/31-Paths-After-Eighteen.md
+31	4	Canadian Armed Forces education subsidies can pay tuition/salary in exchange for service—compare obligation years carefully	极高	大	金钱	0	少	否	C			book/31-Paths-After-Eighteen.md
+31	5	After military service in Canada, transition support exists but government job assignment does not; plan credentials and Veterans Affairs benefits early	极高	大	金钱	0	少	否	C			book/31-Paths-After-Eighteen.md
+31	6	Veteran benefits in Canada are service/injury-based (Veterans Affairs Canada), not a universal discharge allowance/tax deduction package	高	中	金钱	0	少	否	C			book/31-Paths-After-Eighteen.md
+31	7	Public-service jobs in Canada are hired through merit-based competitions (federal GC Jobs, Ontario Public Service), not a single civil-service exam	一般	中	金钱	0	多	是	C			book/31-Paths-After-Eighteen.md
+31	8	Teaching in Ontario requires OCT certification and school-board hiring; northern/remote and French-language roles may have incentives	一般	大	金钱	0	多	是	C			book/31-Paths-After-Eighteen.md
+31	9	Firefighting, paramedic, police, and military-civilian roles in Ontario/Canada have separate recruitment and fitness/medical standards	一般	中	金钱	0	中	些	C			book/31-Paths-After-Eighteen.md
+31	10	Upgrade education later in Ontario through college/university bridging, PLAR, micro-credentials, and OSAP—verify credentials are recognized	一般	中	金钱	少	多	是	C			book/31-Paths-After-Eighteen.md
+31	11	If self-employed/gig-working in Ontario, you still need CPP contributions, taxes, and your own benefits—OHIP is residence-based, drugs/dental are not automatic	一般	大	金钱	多	少	些	C			book/31-Paths-After-Eighteen.md
+31	12	Food delivery, ride-hail, and local freight in Ontario: check employment status, WSIB, insurance, licences, and vehicle costs before counting pay	高	中	金钱	0	少	否	C			book/31-Paths-After-Eighteen.md
+31	13	Tuition-free/targeted programs in Canada come with service or location commitments—read return-of-service terms before accepting	一般	大	金钱	0	多	是	C			book/31-Paths-After-Eighteen.md
+31	14	Before going abroad to work, verify the employer, work permit, and recruiter; never pay deposits or surrender your passport	极高	大	自由	0	少	否	C			book/31-Paths-After-Eighteen.md
+31	15	Working remotely from Canada for a foreign company is generally Canadian-taxable employment/self-employment income—handle payroll, CPP/EI, and HST correctly	一般	中	金钱	0	中	些	C			book/31-Paths-After-Eighteen.md
+31	16	Starting a business in Ontario: use Futurpreneur/Community Futures/BDC and bank financing carefully; grants/loans have eligibility and repayment terms	一般	中	金钱	0	中	些	C			book/31-Paths-After-Eighteen.md
+31	17	New-graduate hiring in Canada: apply before graduation to co-op, internship, and new-grad programs; no hukou/file transfer exists	高	中	金钱	0	少	否	C			book/31-Paths-After-Eighteen.md
+32	1	Before paying tuition abroad, verify the institution is recognized for Canadian credential assessment, immigration, and professional licensing	极高	大	金钱	0	少	否	C			book/32-Studying-Abroad.md
+32	2	Studying in the US requires an F-1 visa and SEVIS compliance—and travellers without a US visa must not transit the US to get elsewhere	极高	大	自由	0	少	否	C			book/32-Studying-Abroad.md
+32	3	Check student work-hour limits across the US, Canada, the UK, and Australia, separating term time, breaks, and job types	高	大	自由	0	少	些	A			book/32-Studying-Abroad.md
+32	4	Check work eligibility and exceptions before dropping to part-time, taking a leave, withdrawing, or transferring	极高	大	自由	0	少	否	A			book/32-Studying-Abroad.md
+32	5	After moving while studying abroad, update your address with the school and immigration authority within that country's deadline	高	中	自由	0	少	否	C			book/32-Studying-Abroad.md
+32	6	Before and during study abroad, check Global Affairs Canada advisories and register with ROCA	高	中	自由	0	少	否	C			book/32-Studying-Abroad.md
+32	7	Australia: OSHC must cover your entire stay without gaps; failing to show proof upon arrival may lead to denied entry	一般	中	金钱	多	少	否	A			book/32-Studying-Abroad.md
+32	8	UK: Besides the visa fee, there is an annual healthcare surcharge — £776 per year for students, paid in full at application time	一般	中	金钱	多	少	否	A			book/32-Studying-Abroad.md
+32	9	Returning to Canada with foreign credentials: get an educational credential assessment (WES/ICAS/regulator) and allow processing time	一般	中	时间	少	中	否	C			book/32-Studying-Abroad.md
+32	10	Before enrolling abroad, search the school for accreditation warnings, closures, and visa-eligibility problems	高	中	金钱	0	少	否	C			book/32-Studying-Abroad.md
+32	11	United States: track your days without work during OPT—keep total unemployment under 90 days, or under 150 days combined with a STEM extension	高	大	自由	0	少	些	A			book/32-Studying-Abroad.md
+32	12	Canada: before you apply for a study permit, get the provincial attestation letter (PAL/TAL) through the school. Master's and doctoral students at public universities are exempt from 2026	高	中	金钱	0	少	否	A			book/32-Studying-Abroad.md
+33	1	After spinal cord injury, sudden severe headache and sweating: first help the person sit upright, loosen clothing, and call 911	极高	大	死亡率	0	少	否	B			book/33-Living-With-Disability.md
+33	2	The first decade after becoming disabled is a high-risk period for suicide; this shouldn’t be dismissed as “just a matter of staying positive.”	高	大	死亡率	0	少	些	A			book/33-Living-With-Disability.md
+33	3	Psychiatric hospitalization in Ontario is voluntary in principle; involuntary admission requires Mental Health Act criteria and rights advice	极高	大	自由	0	少	否	C			book/33-Living-With-Disability.md
+33	4	Keep an eye on the health of whoever provides long-term care at home	高	大	死亡率	0	少	些	A			book/33-Living-With-Disability.md
+33	5	Switch to a pressure-relieving wheelchair cushion and inspect the sitting bones and tailbone daily	一般	中	死亡率	少	少	些	B			book/33-Living-With-Disability.md
+33	6	Do not buy treatments or devices claiming to cure paralysis, blindness, or deafness	一般	中	金钱	0	少	些	A			book/33-Living-With-Disability.md
+33	7	After a disability diagnosis in Ontario, apply in parallel: ODSP, CPP disability, Disability Tax Credit/RDSP, Assistive Devices, home care, transit/parking permits	一般	中	金钱	0	中	否	C			book/33-Living-With-Disability.md
+33	8	For a disabled child in Ontario, apply early for school supports, children's rehabilitation, Assistance for Children with Severe Disabilities, and DTC/CCB disability amounts	高	大	金钱	0	中	否	C		婴幼儿,孩子	book/33-Living-With-Disability.md
+33	9	Home accessibility in Ontario: check municipal/Ontario/federal grants, tax credits, ODSP/ADP supports, and landlord accommodation duties	一般	中	金钱	0	中	否	C			book/33-Living-With-Disability.md
+33	10	When job hunting with a disability in Ontario, you need not disclose diagnosis; request accommodation and know employers have a duty to accommodate	一般	中	金钱	0	少	些	C			book/33-Living-With-Disability.md
+33	11	Disability tax relief in Canada: Disability Tax Credit, medical expenses, RDSP, and caregiver credits—apply through CRA with medical certification	一般	小	金钱	0	少	否	C			book/33-Living-With-Disability.md
+33	12	Guide/service dogs in Ontario may enter public places and transit; know handler rights and documentation rules	一般	中	金钱	0	少	些	C			book/33-Living-With-Disability.md
+33	13	Exam accommodations in Ontario schools/colleges/universities are based on documented disability and functional limitations	一般	中	时间	0	中	否	C			book/33-Living-With-Disability.md
+33	14	Ontario schools must accommodate disabled children; home instruction is a limited option, not a substitute for inclusion	一般	中	金钱	0	中	些	C		孩子	book/33-Living-With-Disability.md
+33	15	Driving with a disability in Ontario: medical reporting, functional assessment, vehicle modifications, and licence conditions are individualized	一般	中	自由	多	多	些	C			book/33-Living-With-Disability.md
+33	16	Do rehabilitation at a proper facility with a rehabilitation medicine department; intensity follows the therapist — more is not always better (evidence from stroke)	一般	大	死亡率	多	多	是	A			book/33-Living-With-Disability.md
+33	17	When hearing declines, get a hearing aid; the reason is to hear now, not to prevent dementia	一般	中	死亡率	多	中	些	A			book/33-Living-With-Disability.md
+33	18	Capacity in Ontario is decision-specific: powers of attorney first, guardianship through OPGT/court only when necessary	一般	中	自由	少	中	些	C			book/33-Living-With-Disability.md
+33	19	Ontario substitute decision-makers must follow the person's prior wishes and best interests; guardians/attorneys can be liable for breaches	一般	中	自由	0	中	些	C			book/33-Living-With-Disability.md
+33	20	If denied a job, probation, or equal pay due to disability in Ontario, human-rights and employment-standards routes may be cheaper than court	一般	中	金钱	多	多	是	C			book/33-Living-With-Disability.md
+33	21	After spinal cord injury, if you cannot void urine, decide the voiding method with the doctor; do not leave an indwelling catheter unmanaged long term; check kidneys and bladder on a lifelong schedule	一般	中	死亡率	少	多	是	B			book/33-Living-With-Disability.md
+34	1	Check ingredient labels before taking two cold or pain medicines together; acetaminophen should be in only one, and go to the hospital the same day if you take too much, even with no symptoms	极高	大	死亡率	0	少	否	B			book/34-Avoid-Serious-Harm-From-Home-Medicines.md
+34	2	Do not give aspirin, nimesulide, or metamizole to children with a fever, avoid metamizole cold medicines in minors, and measure liquid fever meds with the tool from the box	极高	大	死亡率	0	少	否	B		婴幼儿,孩子	book/34-Avoid-Serious-Harm-From-Home-Medicines.md
+34	3	Ask a doctor before taking painkillers like ibuprofen if you are over 60, have had stomach bleeding, or take blood thinners or steroids	极高	大	死亡率	0	少	否	A			book/34-Avoid-Serious-Harm-From-Home-Medicines.md
+34	4	For children under 2 with colds, don’t give them over-the-counter multi-ingredient cold and cough medicines on your own	高	中	死亡率	0	少	否	B		婴幼儿	book/34-Avoid-Serious-Harm-From-Home-Medicines.md
+34	5	Pregnancy after 20 weeks: avoid taking ibuprofen and similar painkillers on your own	高	中	死亡率	0	少	否	B		怀孕	book/34-Avoid-Serious-Harm-From-Home-Medicines.md
+34	6	Take over-the-counter omeprazole for acid reflux for at most 7 days; go straight to the hospital if you have trouble swallowing, vomit blood, or pass black stools	高	中	死亡率	0	少	否	B			book/34-Avoid-Serious-Harm-From-Home-Medicines.md
+34	7	Do not ask a doctor for antibiotics for an ordinary cold	高	中	死亡率	0	少	否	A			book/34-Avoid-Serious-Harm-From-Home-Medicines.md
+34	8	Rehydrate with oral rehydration salts first for diarrhea, and never give antidiarrheal drugs to children under 5	一般	中	死亡率	少	少	否	A			book/34-Avoid-Serious-Harm-From-Home-Medicines.md
+34	9	For headaches, do not take simple painkillers for 15 days a month or combination pills for 10 days, or the medication may be causing the pain	一般	中	死亡率	0	少	些	B			book/34-Avoid-Serious-Harm-From-Home-Medicines.md
+34	10	Clear out expired medicines and leftovers you will not use, on a regular schedule, and put them in the hazardous-waste bin with the packaging; do not keep them at home	一般	小	死亡率	0	少	否	B			book/34-Avoid-Serious-Harm-From-Home-Medicines.md
+34	11	While taking an antibacterial such as a cephalosporin or metronidazole, and for 7 days after stopping, do not drink alcohol, and do not take an alcohol-containing medicine such as Huoxiang Zhengqi oral liquid or cough syrup	一般	小	死亡率	0	少	些	B			book/34-Avoid-Serious-Harm-From-Home-Medicines.md
+34	12	Do not drive, work at heights, or operate machinery while taking cold or allergy medicines containing chlorpheniramine or diphenhydramine	一般	小	死亡率	0	少	些	B			book/34-Avoid-Serious-Harm-From-Home-Medicines.md
+34	13	Check drug labels for grapefruit warnings if you take cholesterol or blood pressure medicine, and skip grapefruit and pomelos if listed	一般	小	死亡率	0	少	些	B			book/34-Avoid-Serious-Harm-From-Home-Medicines.md
+34	14	If you have chronic kidney disease or poor kidney function, do not take painkillers like ibuprofen long-term on your own—consult a doctor first, and avoid starfruit and starfruit juice	一般	中	死亡率	0	少	些	B			book/34-Avoid-Serious-Harm-From-Home-Medicines.md
+35	1	On a day of heavy rain, whether driving, riding, or walking, do not enter flooded underpass tunnels, the space under overpasses, or culverts; if you cannot see how deep the water is, take a detour; if your car stalls in water, get out at once and head for high ground, and do not wait in the car	高	大	死亡率	少	少	些	B			book/35-Major-Disasters.md
+35	2	When a heavy-rain warning rises to orange or red, do not go to an underground car park to move your car, and do not enter underground shopping centres or underground passages; if you are in a basement or the metro and find water pouring down, head for the surface at once	一般	中	死亡率	0	少	些	B			book/35-Major-Disasters.md
+35	3	In a mountain valley, if you encounter heavy rain or receive a flash-flood warning, leave the river channel and floodplain at once and head for high ground on either side; do not run downstream along the valley, do not camp on the floodplain, and once you have evacuated, do not go back	一般	中	死亡率	0	少	些	B			book/35-Major-Disasters.md
+35	4	On heatwave days, contact the older adults and people with chronic diseases in your family once each morning and afternoon, have them stay in an air-conditioned room, and if there is no air conditioning, go to a shopping centre or library to escape the heat; when it is very hot, do not rely only on a fan	高	大	死亡率	少	少	否	A			book/35-Major-Disasters.md
+35	5	During a power outage, do not use a generator, charcoal fire, or gas stove for heating indoors or in the garage, and do not run a car in the garage for warmth either; put the generator outdoors, well away from doors and windows	一般	中	死亡率	0	少	些	B			book/35-Major-Disasters.md
+35	6	When flying, listen to the whole safety demonstration, count how many rows you are from the nearest exits in front of and behind you, keep your seatbelt fastened whenever seated, and in an emergency evacuation take not a single piece of luggage	一般	中	死亡率	0	少	些	B			book/35-Major-Disasters.md
+35	7	At the coast, if you feel an earthquake shaking hard or shaking for a long time, see the sea suddenly recede, or hear a roar from the sea, do not wait for an alert; run at once to high ground or inland	高	大	死亡率	0	少	些	B			book/35-Major-Disasters.md
+35	8	On receiving an alert of a nuclear explosion or a nuclear power plant accident, go into the basement or the middle of a sturdy building nearby, close doors and windows and stay for more than a day, listen to official broadcasts, do not drive away, and do not go out to fetch your children	高	大	死亡率	0	中	些	B			book/35-Major-Disasters.md
+35	9	If buried in rubble in an earthquake, protect your mouth and nose, conserve your strength, knock on pipes and walls with something hard and blow a whistle to signal, and do not keep crying and shouting; after escaping, do not go back into a damaged house to fetch things	一般	中	死亡率	少	少	些	C			book/35-Major-Disasters.md

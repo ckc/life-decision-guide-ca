@@ -1,0 +1,8 @@
+HowToLiveBetter 《高性价比人生指南》 · life-decision-guide-ca skill (Canada, English edition)
+Fork date: 2026-12-14 (America/Toronto)
+Base original: eternity4719/HowToLiveBetter, commit 2e42ee1 (2026-12-09), Simplified Chinese, 35 sections / 785 entries
+Base translation: dlgrv/HowToLiveBetter book/en/ (English, 34 sections / 772 entries); missing 13 entries (§1#50, §6#36-37, §27#21, §35#1-9) translated for this fork per upstream TRANSLATION.md
+Localization: jurisdiction entries rewritten for Canada (Ontario/Toronto) 2026-12-14, figures verified on canada.ca / ontario.ca / toronto.ca / wsib.ca / legalaid.on.ca / tarion.com and cited in-entry with checked-dates; unverified figures omitted and marked TODO: verify (93 notes)
+35 sections, 785 entries, index.tsv 785 rows
+Unlocalized remainder: see docs/canada-localization-todo.md
+Upstream: https://github.com/eternity4719/HowToLiveBetter
